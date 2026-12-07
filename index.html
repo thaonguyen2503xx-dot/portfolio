@@ -1,0 +1,3461 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Thảo Nguyên — Communications Intern Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio của Nguyễn Thảo Nguyên — Thực tập sinh Truyền thông (Communications Intern). Sáng tạo nội dung, thiết kế ấn phẩm, vận hành kênh số và tổ chức sự kiện."
+  />
+
+  <!-- Google Fonts with full Vietnamese diacritic support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=Pacifico&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Pastel Pill Navigation -->
+  <header class="site-nav-wrap">
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="#top" class="nav-brand">
+        <img src="ảnh pro5.jpg" alt="Nguyễn Thảo Nguyên" class="nav-avatar" />
+        <span class="nav-brand-name">Thảo Nguyên</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        aria-label="Mở menu điều hướng"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link" data-section="about">About Me</a>
+        <a href="#experience" class="nav-link" data-section="experience">Kinh nghiệm</a>
+        <a href="#extracurricular" class="nav-link" data-section="extracurricular">Ngoại khóa</a>
+        <a href="#other-activities" class="nav-link" data-section="other-activities">Hoạt động khác</a>
+        <a href="#contact-cta" class="nav-cta">Liên hệ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO / COVER ==================== -->
+    <section class="hero-section" aria-label="Trang bìa Portfolio">
+      <div class="checker-strip" aria-hidden="true"></div>
+
+      <!-- Decorative geometric shapes matching @ref cover -->
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="shape shape-oval-top"></div>
+        <div class="shape shape-rect-top"></div>
+        <div class="shape shape-rect-left"></div>
+        <div class="shape shape-circle-right"></div>
+        <div class="shape shape-circle-bottom"></div>
+        <div class="shape shape-rect-bottom"></div>
+        <div class="shape shape-rect-bottom-right"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-profile-badge reveal">
+          <img src="ảnh pro5.jpg" alt="Ảnh đại diện Nguyễn Thảo Nguyên" class="hero-profile-img" />
+          <div class="hero-profile-meta">
+            <span class="badge-role">Thực tập sinh Truyền thông</span>
+            <span class="badge-sub">Communications Intern • HUST '27</span>
+          </div>
+        </div>
+
+        <div class="hero-title-lockup reveal">
+          <svg class="sparkle sparkle-lg hero-sparkle-left" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 4C37 18 46 27 60 32C46 37 37 46 32 60C27 46 18 37 4 32C18 27 27 18 32 4Z" />
+          </svg>
+
+          <h1 class="hero-h1">
+            <span class="hero-script">Thảo Nguyên's</span>
+            <span class="hero-block">PORTFOLIO</span>
+          </h1>
+
+          <svg class="sparkle sparkle-md hero-sparkle-right" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 4C37 18 46 27 60 32C46 37 37 46 32 60C27 46 18 37 4 32C18 27 27 18 32 4Z" />
+          </svg>
+        </div>
+
+        <p class="hero-tagline reveal">
+          Sáng tạo nội dung • Thiết kế ấn phẩm • Vận hành kênh số • Tổ chức sự kiện
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#about" class="pill-btn pill-btn-pink">
+            <span>Khám phá Portfolio</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#contact-cta" class="pill-btn pill-btn-white">
+            <span>Kết nối ngay</span>
+            <span aria-hidden="true">✉</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="checker-strip" aria-hidden="true"></div>
+    </section>
+
+    <!-- ==================== 1. ABOUT ME ==================== -->
+    <section id="about" class="section-about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left Column: Title, Intro, Education, Skills, Tools -->
+          <div class="about-left">
+            <div class="about-header-row reveal">
+              <svg class="sparkle sparkle-md about-sparkle-1" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M32 4C37 18 46 27 60 32C46 37 37 46 32 60C27 46 18 37 4 32C18 27 27 18 32 4Z" />
+              </svg>
+              <h2 class="about-title">
+                <span class="retro-slab slab-blue">ABOUT</span>
+                <span class="retro-script script-butter about-me-overlay">Me</span>
+              </h2>
+              <svg class="sparkle sparkle-lg about-sparkle-2" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M32 4C37 18 46 27 60 32C46 37 37 46 32 60C27 46 18 37 4 32C18 27 27 18 32 4Z" />
+              </svg>
+            </div>
+
+            <!-- Intro Box -->
+            <div class="double-box intro-card reveal">
+              <h3 class="intro-greeting">
+                <mark class="name-highlight">Nguyễn Thảo Nguyên</mark> — Thực tập sinh Truyền thông
+              </h3>
+              <p class="intro-text">
+                Sinh viên năm 4 tại <strong>Đại học Bách khoa Hà Nội</strong>, có kinh nghiệm thực tế về lên ý tưởng nội dung, thiết kế ấn phẩm và vận hành các kênh truyền thông số. Có hứng thú đặc biệt với lĩnh vực xã hội, các dự án phát triển thanh niên, cộng đồng và phát triển bền vững. Với tinh thần chủ động, khả năng học hỏi và kỹ năng truyền thông, sẵn sàng phối hợp cùng đội ngũ để chuyển hóa các hoạt động, sáng kiến thành những chiến dịch truyền thông ý nghĩa.
+              </p>
+
+              <!-- Contact Quick Chips -->
+              <div class="contact-strip" id="contact-info">
+                <span class="contact-chip">
+                  <span aria-hidden="true">🎂</span>
+                  <span>25/03/2005</span>
+                </span>
+                <a href="tel:0857897558" class="contact-chip contact-chip-link">
+                  <span aria-hidden="true">📞</span>
+                  <span>0857897558</span>
+                </a>
+                <button
+                  type="button"
+                  class="contact-chip contact-chip-btn"
+                  data-copy="0857897558"
+                  title="Sao chép số điện thoại"
+                >
+                  Sao chép SĐT
+                </button>
+                <a href="mailto:thaonguyenwork7@gmail.com" class="contact-chip contact-chip-link">
+                  <span aria-hidden="true">✉️</span>
+                  <span>thaonguyenwork7@gmail.com</span>
+                </a>
+                <button
+                  type="button"
+                  class="contact-chip contact-chip-btn"
+                  data-copy="thaonguyenwork7@gmail.com"
+                  title="Sao chép Email"
+                >
+                  Sao chép Email
+                </button>
+              </div>
+            </div>
+
+            <!-- 3 Bottom Cards: Education, Skills, Tools -->
+            <div class="about-cards-row">
+              <!-- Card 1: Education -->
+              <div class="info-card-group reveal">
+                <h3 class="mini-retro-heading heading-pink">
+                  EDUCATION <span class="mini-vi-sub">/ Học vấn</span>
+                </h3>
+                <div class="double-box info-card info-card-blue">
+                  <div class="edu-item">
+                    <div class="edu-badge">2023 – 2027</div>
+                    <div class="edu-school">Đại học Bách khoa Hà Nội</div>
+                    <div class="edu-note">Chuyên ngành Tiếng Anh Chuyên nghiệp Quốc tế</div>
+                  </div>
+                  <hr class="card-divider" />
+                  <div class="edu-item">
+                    <div class="edu-badge">2020 – 2023</div>
+                    <div class="edu-school">THPT Chuyên Lê Quý Đôn</div>
+                    <div class="edu-note">Tỉnh Điện Biên</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2: Skills & Languages -->
+              <div class="info-card-group reveal">
+                <h3 class="mini-retro-heading heading-pink">
+                  SKILLS <span class="mini-vi-sub">/ Kỹ năng</span>
+                </h3>
+                <div class="double-box info-card info-card-blue">
+                  <div class="skill-block">
+                    <div class="skill-label">Kỹ năng chuyên môn</div>
+                    <div class="skill-pill-grid">
+                      <span class="skill-pill">Xây dựng kế hoạch &amp; Lên ý tưởng</span>
+                      <span class="skill-pill">Vận hành kênh truyền thông</span>
+                      <span class="skill-pill">Thiết kế ấn phẩm (Canva / Lightroom)</span>
+                      <span class="skill-pill">Chụp ảnh &amp; Quay – dựng video</span>
+                      <span class="skill-pill">Theo dõi &amp; Đánh giá hiệu quả</span>
+                      <span class="skill-pill">Làm việc nhóm &amp; Tổ chức sự kiện</span>
+                    </div>
+                  </div>
+                  <hr class="card-divider" />
+                  <div class="skill-block">
+                    <div class="skill-label">Tin học văn phòng</div>
+                    <p class="skill-desc">
+                      Thành thạo Microsoft Office (Word, Excel, PowerPoint, Outlook).
+                    </p>
+                  </div>
+                  <hr class="card-divider" />
+                  <div class="skill-block">
+                    <div class="skill-label">Ngôn ngữ</div>
+                    <div class="lang-pills">
+                      <span class="lang-pill">English — 7.0 IELTS</span>
+                      <span class="lang-pill">Chinese — Beginner</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3: Tools & Courses -->
+              <div class="info-card-group reveal">
+                <h3 class="mini-retro-heading heading-pink">
+                  TOOLS <span class="mini-vi-sub">/ Công cụ</span>
+                </h3>
+                <div class="double-box info-card info-card-blue tools-card">
+                  <div class="tools-icons-grid">
+                    <div class="tool-icon-item" title="Canva">
+                      <img src="canva.jpg" alt="Canva" class="tool-img" />
+                      <span>Canva</span>
+                    </div>
+                    <div class="tool-icon-item" title="CapCut">
+                      <img src="capcut.png" alt="CapCut" class="tool-img tool-img-contain" />
+                      <span>CapCut</span>
+                    </div>
+                    <div class="tool-icon-item" title="Adobe Lightroom">
+                      <img src="lr.png" alt="Adobe Lightroom" class="tool-img" />
+                      <span>Lightroom</span>
+                    </div>
+                    <!-- Crisp SVG Microsoft Office Badges -->
+                    <div class="tool-icon-item" title="Microsoft Word">
+                      <div class="office-badge office-word" aria-hidden="true">W</div>
+                      <span>Word</span>
+                    </div>
+                    <div class="tool-icon-item" title="Microsoft Excel">
+                      <div class="office-badge office-excel" aria-hidden="true">X</div>
+                      <span>Excel</span>
+                    </div>
+                    <div class="tool-icon-item" title="Microsoft PowerPoint">
+                      <div class="office-badge office-ppt" aria-hidden="true">P</div>
+                      <span>PowerPoint</span>
+                    </div>
+                  </div>
+
+                  <hr class="card-divider" />
+                  <div class="courses-block">
+                    <div class="skill-label">Khóa học liên quan</div>
+                    <ul class="course-list">
+                      <li>Meta Social Media Marketing</li>
+                      <li>Measure &amp; Optimize Social Media Marketing Campaigns</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Main Portrait (ảnh to.jpg) -->
+          <div class="about-right reveal">
+            <div class="portrait-stage">
+              <div class="speech-bubble portrait-bubble">Ready to Create!</div>
+              <div class="portrait-frame">
+                <img
+                  src="ảnh to.jpg"
+                  alt="Nguyễn Thảo Nguyên — Ảnh chân dung chính"
+                  class="portrait-main-img"
+                />
+              </div>
+              <div class="oval-sticker sticker-lime portrait-sticker">
+                Communications<br />Intern
+              </div>
+              <div class="oval-sticker sticker-pink portrait-sticker-2">
+                Let's work together
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. WORK EXPERIENCE ==================== -->
+    <section id="experience" class="section-experience">
+      <div class="container">
+        <!-- Oval Section Divider (Slide 3 style) -->
+        <div class="oval-banner-wrap reveal">
+          <div class="oval-banner">
+            <div class="oval-banner-inner">
+              <span class="banner-block-text">WORK EXPERIENCE</span>
+              <span class="banner-script-text">Kinh nghiệm việc làm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 1: Trung tâm Anh Ngữ SEC -->
+        <article class="exp-showcase exp-showcase-sec reveal">
+          <div class="exp-header-center">
+            <div class="exp-company-pill">1/2026 – nay • Đang làm việc</div>
+            <h3 class="exp-title-retro">
+              <span class="retro-script script-pink">Thực tập sinh</span>
+              <span class="retro-slab slab-lime">TRUYỀN THÔNG</span>
+            </h3>
+            <p class="exp-org-name">
+              <strong>Trung tâm Anh Ngữ SEC</strong> — Công Ty Cổ Phần Đầu Tư và Giáo Dục Quốc Tế SEC
+            </p>
+          </div>
+
+          <div class="olympia-grid">
+            <div class="extra-top-grid">
+              <div class="extra-visual-col">
+                <div class="collage-frame frame-pink">
+                  <div class="collage-photo-wrap">
+                    <img
+                      src="pro5 sec.JPG"
+                      alt="Nguyễn Thảo Nguyên — Thực tập sinh Truyền thông tại Trung tâm Anh Ngữ SEC"
+                      class="collage-main-img img-focus-sec"
+                    />
+                  </div>
+                  <div class="oval-sticker sticker-lime collage-tag-1">Thực tập sinh</div>
+                  <div class="oval-sticker sticker-butter collage-tag-2">01/2026 – nay</div>
+                </div>
+              </div>
+
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">NHIỆM VỤ &amp; ĐÓNG GÓP</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    <strong>Thiết kế &amp; Sản xuất nội dung:</strong> Phụ trách thiết kế ấn phẩm đồ họa, quay chụp và dựng video ngắn nhằm chuyển hóa các hoạt động giảng dạy, sự kiện của trung tâm thành nội dung thu hút trên mạng xã hội.
+                  </li>
+                  <li>
+                    <strong>Vận hành kênh &amp; Đánh giá hiệu quả:</strong> Lên kế hoạch nội dung, tối ưu SEO và theo dõi, tổng hợp số liệu tương tác để đánh giá hiệu quả các kênh truyền thông số.
+                  </li>
+                  <li>
+                    <strong>Phối hợp đội ngũ:</strong> Chủ động làm việc cùng các phòng ban liên quan để triển khai đồng bộ các chiến dịch và sự kiện nội bộ.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- SEC Sub-section A: Thiết kế ấn phẩm Giới thiệu học viên (Monitor Mockup - Image 2 design) -->
+            <div class="olympia-subblock">
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-lime">Thiết kế ấn phẩm — Giới thiệu học viên</span>
+                <span class="olympia-sub-note">Bộ 6 ấn phẩm truyền thông • Kỹ năng: Thiết kế ấn phẩm (bấm ảnh để xem lớn)</span>
+              </div>
+
+              <div class="sec-monitor-feature">
+                <div class="monitor-mockup monitor-showcase">
+                  <div class="monitor-bezel">
+                    <div class="monitor-dots"><span></span><span></span><span></span></div>
+                    <div class="monitor-gallery-screen">
+                      <button type="button" class="gthv-thumb-btn" data-modal-title="SEC — Giới thiệu học viên (Mẫu 1)" data-modal-desc="Ấn phẩm truyền thông ưu đãi Giới thiệu học viên — Thiết kế cho Trung tâm Anh Ngữ SEC." data-modal-img="60.jpg">
+                        <img src="60.jpg" alt="Ấn phẩm Giới thiệu học viên SEC mẫu 1" />
+                      </button>
+                      <button type="button" class="gthv-thumb-btn" data-modal-title="SEC — Giới thiệu học viên (Mẫu 2)" data-modal-desc="Ấn phẩm Kết nối bạn hiền – Quà về triền miên cho chương trình Giới thiệu học viên SEC." data-modal-img="62.jpg">
+                        <img src="62.jpg" alt="Ấn phẩm Giới thiệu học viên SEC mẫu 2" />
+                      </button>
+                      <button type="button" class="gthv-thumb-btn" data-modal-title="SEC — Giới thiệu học viên (Mẫu 3)" data-modal-desc="Ấn phẩm Rủ bạn chung đường – Nhận quà yêu thương cho chiến dịch Giới thiệu học viên SEC." data-modal-img="63.jpg">
+                        <img src="63.jpg" alt="Ấn phẩm Giới thiệu học viên SEC mẫu 3" />
+                      </button>
+                      <button type="button" class="gthv-thumb-btn" data-modal-title="SEC — Giới thiệu học viên (Mẫu 4)" data-modal-desc="Ấn phẩm dịp lễ Nghỉ lễ rộn ràng – Học phí nhẹ nhàng cho Trung tâm Anh Ngữ SEC." data-modal-img="64.jpg">
+                        <img src="64.jpg" alt="Ấn phẩm Giới thiệu học viên SEC mẫu 4" />
+                      </button>
+                      <button type="button" class="gthv-thumb-btn" data-modal-title="SEC — Giới thiệu học viên (Mẫu 5)" data-modal-desc="Ấn phẩm Đầu tháng khởi sắc – Quà tặng đầy ắp thuộc chuỗi Giới thiệu học viên SEC." data-modal-img="71.jpg">
+                        <img src="71.jpg" alt="Ấn phẩm Giới thiệu học viên SEC mẫu 5" />
+                      </button>
+                      <button type="button" class="gthv-thumb-btn" data-modal-title="SEC — Giới thiệu học viên (Mẫu 6)" data-modal-desc="Ấn phẩm Mùng 1 sớm mai – Ưu đãi tới tay thuộc chuỗi Giới thiệu học viên SEC." data-modal-img="73.jpg">
+                        <img src="73.jpg" alt="Ấn phẩm Giới thiệu học viên SEC mẫu 6" />
+                      </button>
+                    </div>
+                  </div>
+                  <div class="monitor-stand"></div>
+                  <div class="oval-sticker sticker-lime monitor-tag">Thiết kế ấn phẩm</div>
+                </div>
+
+                <div class="double-box monitor-caption-card">
+                  <span class="work-skill-badge badge-lime static-badge">Thiết kế ấn phẩm</span>
+                  <h5 class="work-media-title">BỘ ẤN PHẨM TRUYỀN THÔNG — GIỚI THIỆU HỌC VIÊN SEC</h5>
+                  <p class="work-media-desc">
+                    Thiết kế trọn bộ 6 ấn phẩm đồ họa đồng bộ nhận diện thương hiệu SEC theo các chủ đề đầu tháng, dịp lễ và ưu đãi giới thiệu bạn bè.
+                  </p>
+                  <p class="monitor-hint">💡 Nhấn trực tiếp vào từng poster trên màn hình để phóng to chi tiết.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SEC Sub-section B: Video Ngắn / Reels (3 Series - Phone Mockup Image 1 design) -->
+            <div class="olympia-subblock">
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-pink">Video Ngắn / Facebook Reels</span>
+                <span class="olympia-sub-note">3 series video nổi bật • Kỹ năng: Quay chụp &amp; Edit video</span>
+              </div>
+
+              <div class="reel-phones-grid">
+                <!-- SEC Reel Series 1 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@sec.english</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="Thumbnail Video phỏng vấn hv.png"
+                        alt="Series Phỏng vấn Học viên SEC"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ SERIES • 5 REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡</span>
+                      <span>💬</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">1. SERIES PHỎNG VẤN HỌC VIÊN</h5>
+                    <p class="work-media-desc">
+                      Chuỗi video phỏng vấn trực tiếp học viên tại SEC chia sẻ phương pháp học từ vựng và hành trình đạt chứng chỉ TOEIC ấn tượng.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a href="https://www.facebook.com/reel/1492093542780028" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel fb-link-sm">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Reels 1</span>
+                      </a>
+                      <a href="https://www.facebook.com/reel/944705185246145" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel fb-link-sm">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Reels 2</span>
+                      </a>
+                      <a href="https://www.facebook.com/reel/1909030433792697" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel fb-link-sm">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Reels 3</span>
+                      </a>
+                      <a href="https://www.facebook.com/reel/1554265059789812" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel fb-link-sm">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Reels 4</span>
+                      </a>
+                      <a href="https://www.facebook.com/reel/1152244030869370" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel fb-link-sm">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Reels 5</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- SEC Reel Series 2 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@sec.english</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail học viên nghĩ gì.jpg"
+                        alt="Series Học viên nghĩ gì về thầy cô ở SEC?"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ SERIES • 2 REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡</span>
+                      <span>💬</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">2. SERIES HỌC VIÊN NGHĨ GÌ VỀ THẦY CÔ Ở SEC?</h5>
+                    <p class="work-media-desc">
+                      Ghi lại những cảm nhận chân thực và gần gũi của học viên về sự tận tâm cũng như phương pháp truyền cảm hứng của giảng viên SEC.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a href="https://www.facebook.com/reel/999697222612260" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Xem Reels 1</span>
+                      </a>
+                      <a href="https://www.facebook.com/reel/1802104854242801" target="_blank" rel="noopener noreferrer" class="fb-link-btn fb-link-reel fb-link-secondary">
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+                        <span>Xem Reels 2</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- SEC Reel Series 3 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@sec.english</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail collocation.jpg"
+                        alt="Series Collocation Tiếng Anh SEC"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ SERIES • DRIVE</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡</span>
+                      <span>💬</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Edit video</div>
+                  </div>
+
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">3. SERIES COLLOCATION TIẾNG ANH</h5>
+                    <p class="work-media-desc">
+                      Chuỗi video ngắn chia sẻ các cụm Collocation tiếng Anh thông dụng theo tình huống thực tế, giúp người học ghi nhớ nhanh và giao tiếp tự nhiên.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a href="https://drive.google.com/drive/folders/1kWKWUX5ZywCb7FhRvzrO94sAC5PLzLL_?usp=sharing" target="_blank" rel="noopener noreferrer" class="fb-link-btn drive-link-btn">
+                        <span aria-hidden="true">📁</span>
+                        <span>Xem Series trên Google Drive</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- SEC Sub-section C: Tổ chức sự kiện - SEC Badminton Championship 2026 -->
+            <div class="olympia-subblock">
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-blue">Tổ chức sự kiện: SEC Badminton – Giải cầu lông nội bộ SEC</span>
+                <span class="olympia-sub-note">Ấn phẩm sự kiện, bài viết chụp ảnh &amp; video recap</span>
+              </div>
+
+              <!-- 1. Hai Monitor Mockup cho 11 ấn phẩm ngang giải cầu lông (không bị cắt viền) -->
+              <div class="double-box monitor-caption-card">
+                <div class="badminton-head-row">
+                  <span class="work-skill-badge badge-lime static-badge">Thiết kế ấn phẩm</span>
+                  <span class="monitor-hint-inline">💡 Nhấn trực tiếp vào từng ấn phẩm trên màn hình để xem kích thước đầy đủ</span>
+                </div>
+                <h5 class="work-media-title">BỘ 11 ẤN PHẨM SỰ KIỆN (KHỔ NGANG) — SEC BADMINTON CHAMPIONSHIP 2026</h5>
+                <p class="work-media-desc" style="margin-bottom: 0;">
+                  Thiết kế trọn bộ ấn phẩm xuyên suốt giải cầu lông nội bộ SEC — được chia thành 2 cụm màn hình (Truyền thông trước giải &amp; Vận hành – Tổng kết) giúp hiển thị trọn vẹn khung hình ngang.
+                </p>
+              </div>
+
+              <div class="monitor-pair-grid">
+                <!-- Monitor 1: Trước giải đấu (6 ấn phẩm) -->
+                <div class="monitor-group-box">
+                  <div class="monitor-sub-label">Cụm 1 • Truyền thông Trước Giải đấu (6 ấn phẩm)</div>
+                  <div class="monitor-mockup monitor-showcase">
+                    <div class="monitor-bezel">
+                      <div class="monitor-dots"><span></span><span></span><span></span></div>
+                      <div class="monitor-gallery-screen monitor-gallery-landscape">
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Thư mời tham gia" data-modal-desc="Ấn phẩm Thư mời tham gia Giải cầu lông nội bộ SEC Badminton Championship 2026." data-modal-img="thư mời.jpg">
+                          <img src="thư mời.jpg" alt="Thư mời SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Thể lệ giải đấu" data-modal-desc="Ấn phẩm phổ biến thể lệ tham dự giải cầu lông nội bộ SEC." data-modal-img="thể lệ.jpg">
+                          <img src="thể lệ.jpg" alt="Thể lệ SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Quy định thi đấu" data-modal-desc="Ấn phẩm quy định thi đấu chính thức của giải SEC Badminton 2026." data-modal-img="quy định thi đấu.jpg">
+                          <img src="quy định thi đấu.jpg" alt="Quy định thi đấu SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Phổ biến luật chơi" data-modal-desc="Ấn phẩm phổ biến luật chơi chi tiết cho các vận động viên SEC." data-modal-img="phổ biến luật chơi.jpg">
+                          <img src="phổ biến luật chơi.jpg" alt="Phổ biến luật chơi SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Agenda sự kiện" data-modal-desc="Ấn phẩm lịch trình chi tiết (Agenda) giải cầu lông nội bộ SEC." data-modal-img="agenda 1.jpg">
+                          <img src="agenda 1.jpg" alt="Agenda SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Công bố bảng đấu" data-modal-desc="Ấn phẩm công bố bảng đấu nam nữ Giải cầu lông nội bộ SEC." data-modal-img="công bố bảng đấu nam nữ.jpg">
+                          <img src="công bố bảng đấu nam nữ.jpg" alt="Công bố bảng đấu nam nữ" />
+                        </button>
+                      </div>
+                    </div>
+                    <div class="monitor-stand"></div>
+                    <div class="oval-sticker sticker-lime monitor-tag">Thiết kế ấn phẩm</div>
+                  </div>
+                </div>
+
+                <!-- Monitor 2: Vận hành & Tổng kết (5 ấn phẩm) -->
+                <div class="monitor-group-box">
+                  <div class="monitor-sub-label">Cụm 2 • Vận hành &amp; Tổng kết Giải đấu (5 ấn phẩm)</div>
+                  <div class="monitor-mockup monitor-showcase">
+                    <div class="monitor-bezel">
+                      <div class="monitor-dots"><span></span><span></span><span></span></div>
+                      <div class="monitor-gallery-screen monitor-gallery-landscape">
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Nhắc lịch thi đấu" data-modal-desc="Ấn phẩm nhắc lịch thi đấu (Reminder) trước giờ bóng lăn." data-modal-img="remind lịch thi đấu.jpg">
+                          <img src="remind lịch thi đấu.jpg" alt="Remind lịch thi đấu SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Minigame" data-modal-desc="Ấn phẩm truyền thông Minigame tương tác cho cổ động viên và nhân sự SEC." data-modal-img="minigame.jpg">
+                          <img src="minigame.jpg" alt="Minigame SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Giải phong cách" data-modal-desc="Ấn phẩm giới thiệu hạng mục Giải phong cách của giải đấu." data-modal-img="giải phong cách.jpg">
+                          <img src="giải phong cách.jpg" alt="Giải phong cách SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Ấn phẩm sự kiện" data-modal-desc="Ấn phẩm đồng hành truyền thông trong khuôn khổ SEC Badminton Championship 2026." data-modal-img="17.jpg">
+                          <img src="17.jpg" alt="Ấn phẩm SEC Badminton" />
+                        </button>
+                        <button type="button" class="gthv-thumb-btn thumb-landscape" data-modal-title="SEC Badminton — Thư cảm ơn kết thúc sự kiện" data-modal-desc="Ấn phẩm cảm ơn vận động viên, cổ động viên và ban tổ chức sau giải đấu." data-modal-img="cảm ơn kết thúc sk.jpg">
+                          <img src="cảm ơn kết thúc sk.jpg" alt="Cảm ơn kết thúc sự kiện SEC Badminton" />
+                        </button>
+                      </div>
+                    </div>
+                    <div class="monitor-stand"></div>
+                    <div class="oval-sticker sticker-lime monitor-tag">Thiết kế ấn phẩm</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Bài viết & Ảnh chụp sự kiện + Video Recap sự kiện -->
+              <div class="badminton-pair-grid">
+                <!-- Badminton Recap Post Card -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="thumbnail badminton sec.jpg"
+                      alt="SEC Badminton Championship 2026 - Ảnh chụp và recap sự kiện"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Chụp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">HẾT MÌNH TRÊN SÂN, HẾT Ý TRONG TỪNG KHOẢNH KHẮC — SEC BADMINTON 2026</h5>
+                    <p class="work-media-desc">
+                      Bài viết và bộ ảnh ghi lại không khí tranh tài sôi nổi, màn cổ vũ nhiệt tình và tinh thần gắn kết của đại gia đình SEC tại giải cầu lông nội bộ.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/permalink.php?story_fbid=pfbid0h1BCFETQGvTyT26rh2gZhjtcujVUcnnCT8MdUccQ9fri13fiNbRh5Yu7MR4qBfm6l&id=61555287227301"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Chụp ảnh</span>
+                    <span>Anh Ngữ SEC</span>
+                  </div>
+                </article>
+
+                <!-- Badminton Video Recap Phone Mockup -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@sec.english</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail video badminton.jpg"
+                        alt="Video Recap Giải đấu SEC Badminton Championship 2026"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ RECAP REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡</span>
+                      <span>💬</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay &amp; Edit video</div>
+                  </div>
+
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">RECAP GIẢI ĐẤU SEC BADMINTON CHAMPIONSHIP 2026</h5>
+                    <p class="work-media-desc">
+                      Video recap nhìn lại những pha cầu kịch tính, khoảnh khắc trao giải rực rỡ và cảm xúc bùng nổ tại giải cầu lông nội bộ SEC.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/1565166931692210"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Video Recap trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience 2: The Olympia Schools -->
+        <article class="exp-showcase exp-showcase-olympia reveal">
+          <div class="exp-header-center">
+            <div class="exp-company-pill pill-butter">3/2024 – 12/2024 • 10 tháng</div>
+            <h3 class="exp-title-retro">
+              <span class="retro-script script-blue">Thực tập sinh</span>
+              <span class="retro-slab slab-pink">TRUYỀN THÔNG</span>
+            </h3>
+            <p class="exp-org-name">
+              <strong>The Olympia Schools</strong> — Công ty CP Giáo dục và Đào tạo Dream House
+            </p>
+          </div>
+
+          <div class="olympia-grid">
+            <div class="extra-top-grid">
+              <div class="extra-visual-col">
+                <div class="collage-frame frame-blue">
+                  <div class="collage-photo-wrap">
+                    <img
+                      src="pro5 olym.jpg"
+                      alt="Nguyễn Thảo Nguyên — Thực tập sinh Truyền thông tại The Olympia Schools"
+                      class="collage-main-img img-focus-olym"
+                    />
+                  </div>
+                  <div class="oval-sticker sticker-pink collage-tag-1">Thực tập sinh</div>
+                  <div class="oval-sticker sticker-butter collage-tag-2">03/2024 – 12/2024</div>
+                </div>
+              </div>
+
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">NHIỆM VỤ &amp; DẤU ẤN</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    Phối hợp cùng đội ngũ lên ý tưởng, viết kịch bản và trực tiếp quay dựng các video ngắn, video recap sự kiện giáo dục trên nền tảng <strong>Facebook và TikTok</strong>.
+                  </li>
+                  <li>
+                    Sản xuất chuỗi bài đăng và bộ ảnh truyền thông bám sát định hướng thương hiệu, truyền tải các hoạt động trải nghiệm và dự án học sinh thành nội dung gần gũi, dễ tiếp cận.
+                  </li>
+                </ul>
+                <div class="tag-row">
+                  <span class="mini-tag">Facebook</span>
+                  <span class="mini-tag">TikTok</span>
+                  <span class="mini-tag">Video Recap</span>
+                  <span class="mini-tag">Copywriting</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sub-section A: Bài viết & Bộ ảnh Truyền thông (6 mục) -->
+            <div class="olympia-subblock">
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-butter">Bài viết &amp; Bộ ảnh Truyền thông</span>
+                <span class="olympia-sub-note">6 dự án nổi bật • Kỹ năng: Viết bài &amp; Nhiếp ảnh</span>
+              </div>
+
+              <div class="work-cards-grid">
+                <!-- Post 1 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="gongrow.jpg"
+                      alt="Go &amp; Grow 2025 Chính thức khởi động"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Nhiếp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">GO &amp; GROW 2025 CHÍNH THỨC KHỞI ĐỘNG – MÙA HÈ CỦA ẨM THỰC VÀ VĂN HOÁ</h5>
+                    <p class="work-media-desc">
+                      Bộ ảnh ghi lại khoảnh khắc hơn 40 trại viên nhí rạng rỡ check-in, làm quen và kết nối đội nhóm trong ngày khai mạc trại hè Go &amp; Grow 2025.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/summercamp.tos/posts/pfbid0R5b1JWJUtdRk6ZkstpTwLKSNs49tBTThR1SkDu21p534JT8DCPHfuZ3ZNAQdjEtCl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Nhiếp ảnh</span>
+                    <span>Olympia Summer Camp</span>
+                  </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="supersummer.jpg"
+                      alt="Super Summer 2025 - Hành trình nghệ thuật"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Nhiếp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">SUPER SUMMER 2025 – HÀNH TRÌNH NGHỆ THUẬT VỪA KHẼ MỞ RA</h5>
+                    <p class="work-media-desc">
+                      Loạt ảnh ghi lại không khí sôi động ngày đầu tiên của trại hè nghệ thuật Super Summer 2025 với các hoạt động múa hát, đánh thức giác quan và chụp ảnh tập thể.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/summercamp.tos/posts/pfbid0ZsGerMefbFrfHMh9WhwDQuvES8FYSAWj4V4AF2CKGS4QCGLxB9BPSS3xde5ts3tal"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Nhiếp ảnh</span>
+                    <span>Olympia Summer Camp</span>
+                  </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="gongrowrecap.jpg"
+                      alt="Go &amp; Grow 2025 - Khép lại hành trình 7 ngày"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Nhiếp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">GO &amp; GROW 2025 | KHÉP LẠI HÀNH TRÌNH 7 NGÀY ĐẦY MÀU SẮC</h5>
+                    <p class="work-media-desc">
+                      Bộ ảnh lễ tổng kết trại hè ghi lại khoảnh khắc các "đầu bếp nhí" tự tay làm bánh tặng bố mẹ và biểu diễn văn nghệ đầy năng lượng.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/summercamp.tos/posts/pfbid02u1HGD3sp7L9xzW5etPANMyMjkQ7kiPTNvMujEvFWARTgLhGnekJsR7VMNUqgPAHUl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Nhiếp ảnh</span>
+                    <span>Olympia Summer Camp</span>
+                  </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="1vvn.jpg"
+                      alt="Triển lãm tranh và lễ trao giải Một Vòng Việt Nam"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Nhiếp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">HÀNH TRÌNH “MỘT VÒNG VIỆT NAM”: TRIỂN LÃM TRANH VÀ LỄ TRAO GIẢI</h5>
+                    <p class="work-media-desc">
+                      Bộ ảnh ghi lại không gian triển lãm tranh rực rỡ tại sảnh trường và khoảnh khắc trao giải đầy tự hào cho các thí sinh cuộc thi vẽ tranh “Một Vòng Việt Nam”.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/theolympiaschools/posts/pfbid02aRpBTXfLpHPQo679GyaFsqpava6r5rJVD2CxGX2mjuX383uhj9Fdii9Qznydenspl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Nhiếp ảnh</span>
+                    <span>The Olympia Schools</span>
+                  </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="nsn.jpg"
+                      alt="Nghệ sĩ nhỏ trên sân khấu lớn: Olympians Tiểu học"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Nhiếp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">NGHỆ SĨ NHỎ TRÊN SÂN KHẤU LỚN: NGÀY BIỂU DIỄN CỦA OLYMPIANS TIỂU HỌC</h5>
+                    <p class="work-media-desc">
+                      Bộ ảnh nhiếp ảnh sự kiện ghi lại các tiết mục nhạc kịch và sân khấu hóa truyện cổ tích, ngụ ngôn Việt Nam đầy cảm xúc của học sinh Tiểu học Olympia.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/theolympiaschools/posts/pfbid023G4RL1B3MUMzpwkFSdosfkLjE7hJq8hXWoV7s43w1qLwEwoMrGPzbmdmm1hXYvwvl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Nhiếp ảnh</span>
+                    <span>The Olympia Schools</span>
+                  </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="sách k3.jpg"
+                      alt="Cuộc thi Giới thiệu sách: Khi sách kể chuyện, Khối 3 cất lời"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Viết bài &amp; Nhiếp ảnh</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">CUỘC THI GIỚI THIỆU SÁCH: KHI SÁCH KỂ CHUYỆN, KHỐI 3 CẤT LỜI</h5>
+                    <p class="work-media-desc">
+                      Bộ ảnh ghi lại vòng chung kết sáng tạo của Cuộc thi Giới thiệu sách khối 3 tại thư viện trường và khoảnh khắc vinh danh các Olympians đạt giải.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/theolympiaschools/posts/pfbid0j2aUCLSE7P5iSQgLf6eQrVbVLnRCexsRFYUmahBa2EVFK2pkatzwPm1DmDMddVcwl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📷 Viết bài &amp; Nhiếp ảnh</span>
+                    <span>The Olympia Schools</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Sub-section B: Video Ngắn / Facebook Reels (6 mục - Phone Mockup Image 1 design) -->
+            <div class="olympia-subblock">
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-pink">Video Ngắn / Facebook Reels</span>
+                <span class="olympia-sub-note">6 sản phẩm video • Kỹ năng: Quay chụp &amp; Edit video</span>
+              </div>
+
+              <div class="reel-phones-grid">
+                <!-- Reel 1 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@theolympiaschools</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail 1.jpg"
+                        alt="TOS 2025 Cất cánh rực rỡ"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡ 125</span>
+                      <span>💬 1</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">TOS 2025 CẤT CÁNH RỰC RỠ</h5>
+                    <p class="work-media-desc">
+                      Video ghi lại khoảnh khắc tốt nghiệp đầy tự hào của học sinh K12 trong lễ phục tím trước thềm kỳ thi THPT Quốc gia và ứng tuyển đại học.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/1628281834534545"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Reel 2 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@theolympiaschools</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail 2.jpg"
+                        alt="Một năm học rực rỡ qua những con số biết nói"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡ 55</span>
+                      <span>💬 2</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">MỘT NĂM HỌC RỰC RỠ QUA NHỮNG CON SỐ BIẾT NÓI</h5>
+                    <p class="work-media-desc">
+                      Video tổng kết năm học năng động, điểm lại những con số ấn tượng về dự án, giải thưởng và hoạt động thực hành khoa học của học sinh Olympia.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/2452601625101905"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Reel 3 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@theolympiaschools</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail 3.jpg"
+                        alt="Những con số ấn tượng trong môn Tiếng Anh Tiểu học Olympia"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡ 36</span>
+                      <span>💬 1</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">NHỮNG CON SỐ ẤN TƯỢNG TRONG MÔN TIẾNG ANH TIỂU HỌC</h5>
+                    <p class="work-media-desc">
+                      Video giới thiệu thành tích học tập và khả năng thuyết trình tiếng Anh tự tin của học sinh Tiểu học Olympia giữa không gian triển lãm tranh.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/2638978496308198"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Reel 4 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@theolympiaschools</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail 4.jpg"
+                        alt="Olympians và các dự án nghiên cứu khoa học mở rộng"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡ 41</span>
+                      <span>💬 1</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">OLYMPIANS VÀ CÁC DỰ ÁN NGHIÊN CỨU KHOA HỌC MỞ RỘNG</h5>
+                    <p class="work-media-desc">
+                      Video ghi lại hình ảnh các học sinh Olympia trình bày poster và thực hành nghiên cứu khoa học chuyên sâu tại phòng thí nghiệm của trường.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/2748712165320650"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Reel 5: Series Cất cánh K12 (2 Reels) -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@theolympiaschools</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail 5.jpg"
+                        alt="Series Cất cánh K12"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ SERIES • 2 REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡ 98</span>
+                      <span>💬 3</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">SERIES CẤT CÁNH K12: CHINH PHỤC ĐẠI HỌC TOP ĐẦU</h5>
+                    <p class="work-media-desc">
+                      Chuỗi 2 video tôn vinh hành trình học sinh K12 khóa tốt nghiệp 2025 xuất sắc giành học bổng và trúng tuyển vào các trường đại học hàng đầu thế giới.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/1030667248404083"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels 1</span>
+                      </a>
+                      <a
+                        href="https://www.facebook.com/reel/700976782405546"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel fb-link-secondary"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels 2</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Reel 6: Olympia - Bloom Beyond -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>Posts</span>
+                      <span>@theolympiaschools</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail bloom beyond.jpg"
+                        alt="Olympia - Bloom Beyond"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill">▶ REELS</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>♡</span>
+                      <span>💬</span>
+                      <span>➤</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay chụp &amp; Edit video</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">OLYMPIA – BLOOM BEYOND</h5>
+                    <p class="work-media-desc">
+                      Video ghi lại không khí hân hoan ngày tựu trường và những chia sẻ tự tin của học sinh Olympia về tinh thần vượt khỏi vùng an toàn theo chủ đề Bloom Beyond.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.facebook.com/reel/1218079536753459"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn fb-link-reel"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem Reels trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 3. EXTRACURRICULAR ACTIVITIES ==================== -->
+    <section id="extracurricular" class="section-extra">
+      <div class="container">
+        <!-- Oval Section Divider (Slide 6 style) -->
+        <div class="oval-banner-wrap reveal">
+          <div class="oval-banner">
+            <div class="oval-banner-inner">
+              <span class="banner-block-text">EXTRACURRICULAR</span>
+              <span class="banner-script-text">Hoạt động ngoại khóa</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Lọc hoạt động ngoại khóa">
+          <button type="button" class="filter-btn active" data-filter="all">Tất cả (5)</button>
+          <button type="button" class="filter-btn" data-filter="comms">Truyền thông &amp; Thương hiệu</button>
+          <button type="button" class="filter-btn" data-filter="event">Sự kiện &amp; Đại sứ</button>
+          <button type="button" class="filter-btn" data-filter="club">Câu lạc bộ</button>
+        </div>
+
+        <div class="extra-list">
+          <!-- Activity 1: YNET Việt Nam -->
+          <article class="extra-card extra-card-showcase extra-card-blue reveal" data-category="comms event">
+            <div class="extra-top-grid">
+              <div class="extra-visual-col">
+                <div class="collage-frame frame-lime">
+                  <div class="collage-photo-wrap">
+                    <img
+                      src="ảnh btc ycaw 3.jpg"
+                      alt="Nguyễn Thảo Nguyên — Ban Tổ Chức YCAW 2026"
+                      class="collage-main-img"
+                    />
+                  </div>
+                  <div class="oval-sticker sticker-blue collage-tag-1">Ban Truyền thông &amp; Thương hiệu</div>
+                  <div class="oval-sticker sticker-pink collage-tag-2">BAN TỔ CHỨC</div>
+                </div>
+              </div>
+
+              <div class="extra-content-col">
+                <div class="extra-meta-row">
+                  <span class="time-pill">2/2026 – nay</span>
+                  <span class="role-badge">Ban Truyền thông &amp; Thương hiệu</span>
+                </div>
+                <h3 class="extra-heading">
+                  <span class="retro-slab-sm slab-pink">YNET VIỆT NAM</span>
+                </h3>
+                <p class="extra-org">Mạng lưới Thanh Niên Việt Nam về Khí hậu</p>
+                <div class="double-box extra-desc-box">
+                  <ul class="retro-bullet-list">
+                    <li>Xây dựng định hướng nội dung, lên ý tưởng và viết bài trên fanpage, website và các kênh truyền thông của YNet về chủ đề khí hậu và phát triển thanh niên.</li>
+                    <li>Thiết kế ấn phẩm và sản xuất video truyền thông cho mạng xã hội, góp phần lan tỏa các sáng kiến cộng đồng tới người trẻ.</li>
+                    <li>Thành viên BTC điều phối và triển khai truyền thông cho các dự án tạo tác động xã hội trọng điểm: <strong>Tuần lễ Thanh niên Hành động vì Khí hậu (YCAW 2026)</strong>, <strong>Youth Climate Summer Camp (YCSC)</strong>, <strong>Hội nghị Thanh niên Việt Nam vì Khí hậu (LCOY 2026)</strong>.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- YCAW 2026 Showcase Sub-section -->
+            <div class="ycaw-showcase-wrap">
+              <div class="ynet-event-banner event-banner-lime double-box">
+                <span class="event-number-pill">SỰ KIỆN 01</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">TUẦN LỄ THANH NIÊN HÀNH ĐỘNG VÌ KHÍ HẬU (YCAW 2026)</h4>
+                  <p class="event-spotlight-sub">Viet Nam Youth Climate Action Week • Hình ảnh BTC, Lên nội dung, Viết bài &amp; Video Recap</p>
+                </div>
+              </div>
+
+              <!-- 1. 3 Ảnh Ban Tổ Chức YCAW 2026 -->
+              <div class="ycaw-btc-grid">
+                <button type="button" class="ycaw-btc-card frame-butter" data-modal-title="YCAW 2026 — Hội thảo Đối thoại Hậu COP31" data-modal-desc="Khoảnh khắc tập thể Ban Tổ Chức và đại biểu tại Hội thảo Đối thoại Hậu COP31 trong khuôn khổ Tuần lễ Thanh niên Việt Nam Hành động vì Khí hậu." data-modal-img="ảnh btc ycaw 1.jpg">
+                  <div class="ycaw-btc-img-wrap">
+                    <img src="ảnh btc ycaw 1.jpg" alt="BTC YCAW 2026 Hội thảo Đối thoại Hậu COP31" />
+                  </div>
+                  <span class="oval-sticker sticker-blue ycaw-btc-tag">Hội thảo Hậu COP31</span>
+                </button>
+
+                <button type="button" class="ycaw-btc-card frame-pink" data-modal-title="YCAW 2026 — Tác nghiệp Ban Tổ Chức" data-modal-desc="Tác nghiệp truyền thông, chụp ảnh và hỗ trợ vận hành các gian hàng tương tác tại sự kiện YCAW 2026." data-modal-img="ảnh btc ycaw 2.jpg">
+                  <div class="ycaw-btc-img-wrap">
+                    <img src="ảnh btc ycaw 2.jpg" alt="BTC YCAW 2026 tác nghiệp" />
+                  </div>
+                  <span class="oval-sticker sticker-lime ycaw-btc-tag">On Duty • Tác nghiệp BTC</span>
+                </button>
+
+                <button type="button" class="ycaw-btc-card frame-lime" data-modal-title="YCAW 2026 — Triển lãm Sáng kiến Thanh niên" data-modal-desc="Không gian trưng bày và kết nối tại Triển lãm Sáng kiến Thanh niên thuộc khuôn khổ YCAW 2026." data-modal-img="thumbnail showcase.jpg">
+                  <div class="ycaw-btc-img-wrap">
+                    <img src="thumbnail showcase.jpg" alt="Triển lãm Sáng kiến Thanh niên YCAW 2026" />
+                  </div>
+                  <span class="oval-sticker sticker-pink ycaw-btc-tag">Triển lãm Sáng kiến Thanh niên</span>
+                </button>
+              </div>
+
+              <!-- 2. 3 Bài viết (Lên nội dung & Viết bài) -->
+              <div class="work-cards-grid">
+                <!-- YCAW Post 1 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="5 hình thức tổ chức.jpg"
+                      alt="YCAW 2026 - Giới thiệu 5 hình thức tổ chức phiên chuyên đề"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">YCAW 2026 | GIỚI THIỆU 5 HÌNH THỨC TỔ CHỨC PHIÊN CHUYÊN ĐỀ</h5>
+                    <p class="work-media-desc">
+                      Bài viết giới thiệu 5 hình thức tổ chức phiên chuyên đề dành cho các tổ chức, dự án và sáng kiến thanh niên đăng ký tham gia YCAW 2026.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/photo/?fbid=1168703072390290&set=a.284011124192827"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YNET Việt Nam</span>
+                  </div>
+                </article>
+
+                <!-- YCAW Post 2 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="giải đáp thắc mắc.png"
+                      alt="YCAW 2026 - Giải đáp thắc mắc về Không gian tương tác sáng kiến thanh niên"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">YCAW 2026 | GIẢI ĐÁP THẮC MẮC KHÔNG GIAN TƯƠNG TÁC SÁNG KIẾN</h5>
+                    <p class="work-media-desc">
+                      Bài viết tổng hợp và giải đáp các thắc mắc hỗ trợ sáng kiến thanh niên chuẩn bị hồ sơ trưng bày tại “Một hành trình, muôn lối đi”.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid02Cx49Ew3Gk3ESD5ktWXU7NGSJ8tP5Cg5Gt4NQJEYat1SjuEYDDzG7YZJEtUVy8LM8l"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YNET Việt Nam</span>
+                  </div>
+                </article>
+
+                <!-- YCAW Post 3 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="mở đơn dky.jpg"
+                      alt="YCAW 2026 - Mở đơn đăng ký Tập huấn #2: Lãnh đạo bao trùm"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">YCAW 2026 | MỞ ĐƠN TẬP HUẤN BUỔI 2: LÃNH ĐẠO BAO TRÙM</h5>
+                    <p class="work-media-desc">
+                      Bài viết thông báo mở đơn đăng ký buổi tập huấn trực tuyến “Lãnh đạo bao trùm” với diễn giả Nguyễn Duy nhằm nâng cao năng lực thanh niên.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid027F9XucZ3wZRSNvDAjHGUVKW2Rvoo69T9iBbrLYFDnHQpzYdCqC6id5XjLzSXqjbPl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YNET Việt Nam</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- 3. Video Recap YCAW 2026 (Phone Mockup + Drive Link) -->
+              <article class="ycaw-video-feature double-box">
+                <div class="phone-mockup">
+                  <div class="phone-notch">
+                    <span>Reels</span>
+                    <span>@ynetvietnam</span>
+                    <span>•••</span>
+                  </div>
+                  <div class="phone-screen phone-screen-media">
+                    <img
+                      src="thumbnail vid ycaw.jpg"
+                      alt="Video Recap YCAW 2026"
+                      class="phone-thumb-img"
+                    />
+                    <span class="reel-play-pill">▶ VIDEO RECAP</span>
+                  </div>
+                  <div class="phone-footer">
+                    <span>♡</span>
+                    <span>💬</span>
+                    <span>➤</span>
+                  </div>
+                  <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay &amp; Edit video</div>
+                </div>
+
+                <div class="ycaw-video-info">
+                  <span class="work-skill-badge badge-pink static-badge">Video Recap • YCAW 2026</span>
+                  <h5 class="work-media-title">VIDEO RECAP — TUẦN LỄ THANH NIÊN VIỆT NAM HÀNH ĐỘNG VÌ KHÍ HẬU YCAW 2026</h5>
+                  <p class="work-media-desc">
+                    Video tổng hợp những khoảnh khắc nổi bật, tinh thần kết nối cùng UNICEF, các đối tác và những sáng kiến thanh niên hành động vì khí hậu tại YCAW 2026.
+                  </p>
+                  <div class="work-media-actions">
+                    <a
+                      href="https://drive.google.com/file/d/1UtBhdqc2L_7NeGQItGnFWEFledSdngXX/view?usp=sharing"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="fb-link-btn drive-link-btn"
+                    >
+                      <span aria-hidden="true">📁</span>
+                      <span>Xem Video Recap trên Google Drive</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- LCOY 2026 Showcase Sub-section -->
+            <div class="ycaw-showcase-wrap">
+              <div class="ynet-event-banner event-banner-butter double-box">
+                <span class="event-number-pill">SỰ KIỆN 02</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">HỘI NGHỊ THANH NIÊN VIỆT NAM VỀ KHÍ HẬU (LCOY 2026)</h4>
+                  <p class="event-spotlight-sub">Local Conference of Youth Viet Nam • 5 bài viết truyền thông — Lên nội dung &amp; Viết bài</p>
+                </div>
+              </div>
+
+              <div class="work-cards-grid">
+                <!-- LCOY Post 1 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail lcoy đóng đơn.jpg"
+                      alt="LCOY Việt Nam 2026 - Chính thức đóng đơn đăng ký"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">LCOY VIỆT NAM 2026 | CHÍNH THỨC ĐÓNG ĐƠN ĐĂNG KÝ THAM GIA</h5>
+                    <p class="work-media-desc">
+                      Bài viết thông báo cổng đăng ký tham gia LCOY Việt Nam 2026 đã chính thức đóng và thông tin mốc thời gian xét duyệt, trả kết quả cho ứng viên.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid0WSBTS8Qd1iA6MTfgoqpebk6pD17wBciHztLaF1Uz68hqwdwepoonsZdK2qwXLAyEl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>LCOY Việt Nam 2026</span>
+                  </div>
+                </article>
+
+                <!-- LCOY Post 2 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail lcoy mở đơn.jpg"
+                      alt="LCOY Việt Nam 2026 - Chính thức mở đơn tuyển đại biểu"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">LCOY VIỆT NAM 2026 | CHÍNH THỨC MỞ ĐƠN TUYỂN ĐẠI BIỂU</h5>
+                    <p class="work-media-desc">
+                      Bài viết thông báo mở đơn tuyển đại biểu thanh niên Việt Nam (16–35 tuổi) tham gia Giai đoạn 3 của Hội nghị Thanh niên Việt Nam về Khí hậu 2026.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid0S6T8dk71HN1WUFeSq25ruAkvtHJU8RkggWVqMpU8KQwNTBTJFwwRzA2ntUHQyiPXl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>LCOY Việt Nam 2026</span>
+                  </div>
+                </article>
+
+                <!-- LCOY Post 3 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail lcoy kêu gọi.jpg"
+                      alt="LCOY Việt Nam 2026 - Kêu gọi đóng góp tiếng nói cho Tuyên bố Thanh niên"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">LCOY VIỆT NAM 2026 | KÊU GỌI ĐÓNG GÓP BẢN TUYÊN BỐ THANH NIÊN</h5>
+                    <p class="work-media-desc">
+                      Bài viết kêu gọi người trẻ đóng góp quan điểm và giải pháp cho Bản Tuyên bố chung Thanh niên Việt Nam (Vietnam Youth Statement) 2026.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid0xxQSoUD9FxmFDBtHerFKpug5uWn5tSc8MBjMBrQFVc7kA2zW2DCTzUw3QF6mFGJQl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>LCOY Việt Nam 2026</span>
+                  </div>
+                </article>
+
+                <!-- LCOY Post 4 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail 6 cde.jpg"
+                      alt="Khám phá 6 chủ đề trọng tâm của LCOY Việt Nam 2026"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">KHÁM PHÁ 6 CHỦ ĐỀ TRỌNG TÂM CỦA LCOY VIỆT NAM 2026</h5>
+                    <p class="work-media-desc">
+                      Bài viết giới thiệu 6 chủ đề trọng tâm làm nền tảng cho các buổi đào tạo, thảo luận và quá trình đồng kiến tạo Tuyên bố Thanh niên 2026.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid0H15NWJ8S2Wk56cJwmDsWSMTAoXLU3PePYbsgXy3ZVDYAEGCFUKikkEZpTbCc2eMzl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>LCOY Việt Nam 2026</span>
+                  </div>
+                </article>
+
+                <!-- LCOY Post 5 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail lcoy unicef.jpg"
+                      alt="LCOY Việt Nam 2026 - Đối tác Chiến lược UNICEF Việt Nam"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">LCOY VIỆT NAM 2026 | ĐỐI TÁC CHIẾN LƯỢC: UNICEF VIỆT NAM</h5>
+                    <p class="work-media-desc">
+                      Bài viết công bố và tri ân UNICEF Việt Nam đồng hành với vai trò Đối tác Chiến lược nhằm thúc đẩy tiếng nói người trẻ ứng phó biến đổi khí hậu.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/ynetvietnam/posts/pfbid0CZ1fWA3tSuxdtV48B8BR4VbfvE3nBuxzfHehx3dTPRdPhLMHqzjhzm6coBji2hLql"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>LCOY Việt Nam 2026</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- YCSC 2026 Showcase Sub-section -->
+            <div class="ycaw-showcase-wrap">
+              <div class="ynet-event-banner event-banner-pink double-box">
+                <span class="event-number-pill">SỰ KIỆN 03</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">YOUTH CLIMATE SUMMER CAMP (YCSC 2026)</h4>
+                  <p class="event-spotlight-sub">Trại hè Khí hậu Thanh thiếu niên 2026 • 5 bài viết (Lên nội dung &amp; Viết bài) + 1 Reels</p>
+                </div>
+              </div>
+
+              <div class="work-cards-grid">
+                <!-- YCSC Post 1 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail ycsc mở đơn.jpg"
+                      alt="YCSC 2026 - Chính thức mở đơn đăng ký Trại hè Khí hậu Thanh thiếu niên 2026"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">CHÍNH THỨC MỞ ĐƠN ĐĂNG KÝ TRẠI HÈ KHÍ HẬU THANH THIẾU NIÊN 2026</h5>
+                    <p class="work-media-desc">
+                      Bài viết thông báo mở đơn tuyển trại viên (16–18 tuổi) tham gia Trại hè YCSC 2026 chủ đề “Tiếng vọng Thiên nhiên – Kể chuyện vì Khí hậu”.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/youthclimatesummercamp/posts/pfbid02gLWrhW283CBexpiGsPqpznVcD9PfAGZz3t36hbCmCtET7e4oheErQk1nFWdwi3Cvl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YCSC 2026</span>
+                  </div>
+                </article>
+
+                <!-- YCSC Post 2 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail ycsc kể chuyện.jpg"
+                      alt="Climate Storytelling 101 - Vì sao kể chuyện lại quan trọng"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">CLIMATE STORYTELLING 101: VÌ SAO NHỮNG CON SỐ KHÔNG CÒN GÂY GIẬT MÌNH?</h5>
+                    <p class="work-media-desc">
+                      Bài viết lý giải hiệu ứng tâm lý “Psychic Numbing” và giới thiệu nghệ thuật Kể chuyện Khí hậu giúp thông điệp môi trường chạm tới cảm xúc hơn.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/youthclimatesummercamp/posts/pfbid029BR5RxRNJm5JVhaegH5S51qiUVyWrwjsh8UGSgnHsJamDCepUzHuaQpQg7N5PHU9l"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YCSC 2026</span>
+                  </div>
+                </article>
+
+                <!-- YCSC Post 3 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail ycsc carbon.jpg"
+                      alt="Know Your Climate #01 - Carbon Footprint"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">[KNOW YOUR CLIMATE] CARBON FOOTPRINT – BẠN ĐANG ĐỂ LẠI “DẤU VẾT” GÌ?</h5>
+                    <p class="work-media-desc">
+                      Bài viết giải thích khái niệm Dấu chân Carbon từ thói quen tiêu dùng hằng ngày và cách giảm phát thải bền vững từ cá nhân đến cộng đồng.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/youthclimatesummercamp/posts/pfbid0oaeXpPPGuaFG6MzCdydTHuWKUR9WK17VLw3CK7qAJRvCmggQRhhv5b9GvJE5eQKal"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YCSC 2026</span>
+                  </div>
+                </article>
+
+                <!-- YCSC Post 4 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail ycsc diễn giả.jpg"
+                      alt="YCSC 2026 - Gặp gỡ diễn giả Trần Thái Bình"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">GẶP GỠ DIỄN GIẢ TRẦN THÁI BÌNH – CO-FOUNDER “GREEN BELI FARM”</h5>
+                    <p class="work-media-desc">
+                      Bài viết giới thiệu diễn giả Trần Thái Bình chia sẻ về mô hình nông nghiệp thuận tự nhiên, dự án cộng đồng và truyền thông mạng xã hội tại YCSC 2026.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/youthclimatesummercamp/posts/pfbid0ghvRCSr7RtvFA8EJmRk7JWTWJ1fYBYgLa9zBFdxcEq6rbnShjuTnBhCChSgsUuoPl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YCSC 2026</span>
+                  </div>
+                </article>
+
+                <!-- YCSC Post 5 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail ycsc ttin.jpg"
+                      alt="YCSC 2026 - Phân biệt thông tin sai lệch về biến đổi khí hậu"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Lên nội dung &amp; Viết bài</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">PHÂN BIỆT THÔNG TIN SAI LỆCH VỀ BIẾN ĐỔI KHÍ HẬU</h5>
+                    <p class="work-media-desc">
+                      Bài viết hướng dẫn nhận diện thông tin sai lệch (misinformation) và sai lệch có chủ đích (disinformation) về khí hậu theo định nghĩa UNDP.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/youthclimatesummercamp/posts/pfbid08sWL7wYVV9WDJBrzNPEyjQvs1CRVnBgYxX1arjH3WvNgCf9HaCgeJQcWSSKTqNfMl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>✍️ Lên nội dung &amp; Viết bài</span>
+                    <span>YCSC 2026</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- YCSC Reels (Phone Mockup) -->
+              <article class="ycaw-video-feature double-box">
+                <div class="phone-mockup">
+                  <div class="phone-notch">
+                    <span>Reels</span>
+                    <span>@youthclimatesummercamp</span>
+                    <span>•••</span>
+                  </div>
+                  <div class="phone-screen phone-screen-media">
+                    <img
+                      src="thumbnail video charac.png"
+                      alt="YCSC Reels - Choose Your Character"
+                      class="phone-thumb-img"
+                    />
+                    <span class="reel-play-pill">▶ REELS</span>
+                  </div>
+                  <div class="phone-footer">
+                    <span>♡</span>
+                    <span>💬</span>
+                    <span>➤</span>
+                  </div>
+                  <div class="oval-sticker sticker-butter mockup-tag-bottom">Quay &amp; Edit video</div>
+                </div>
+
+                <div class="ycaw-video-info">
+                  <span class="work-skill-badge badge-pink static-badge">Facebook Reels • YCSC 2026</span>
+                  <h5 class="work-media-title">REELS YCSC 2026 | CHOOSE YOUR CHARACTER</h5>
+                  <p class="work-media-desc">
+                    Video ngắn giới thiệu 5 hình mẫu nhân vật trẻ năng động tham gia YCSC: The Connector, The Photographer, The Changemaker, The Researcher và The Creator.
+                  </p>
+                  <div class="work-media-actions">
+                    <a
+                      href="https://www.facebook.com/reel/980007134810489"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="fb-link-btn fb-link-reel"
+                    >
+                      <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                      </svg>
+                      <span>Xem Reels trên Facebook</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </article>
+
+          <!-- Activity 2: Mondelez Kinh Đô -->
+          <article class="extra-card extra-card-showcase extra-card-pink reveal" data-category="event comms">
+            <div class="extra-content-col">
+              <div class="extra-meta-row">
+                <span class="time-pill">11/2026 – nay</span>
+                <span class="role-badge">Đại sứ sinh viên — Campus Lead (HUST &amp; UET)</span>
+              </div>
+              <h3 class="extra-heading">
+                <span class="retro-slab-sm slab-butter">MONDELEZ KINH ĐÔ</span>
+              </h3>
+              <p class="extra-org">Mondelez Taste The Future Management Trainee 2027</p>
+              <div class="double-box extra-desc-box">
+                <ul class="retro-bullet-list">
+                  <li>Phối hợp, điều phối công việc và đảm bảo tiến độ của nhóm Đại sứ sinh viên thuộc <strong>Campus HUST &amp; UET</strong>.</li>
+                  <li>Lên bài đăng truyền thông trên LinkedIn cho các cột mốc quan trọng trong khuôn khổ <strong>Taste The Future Management Trainee 2027</strong> (mở đơn, webinar, hội thảo tại HUST).</li>
+                  <li>Theo dõi, tổng hợp hiệu quả tiếp cận của các bài truyền thông (đạt <strong>2.800+ impressions</strong> qua các bài đăng nổi bật) và kết hợp cùng các CLB, Group, LAB sinh viên để mở rộng độ phủ.</li>
+                  <li>Tham gia hỗ trợ trực tiếp (on-site) và điều phối sinh viên tại các sự kiện, hội thảo hướng nghiệp thuộc chương trình.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 4 Ảnh Bài đăng & Analytics LinkedIn (mon 1 - mon 4) -->
+            <div class="ycaw-showcase-wrap">
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-butter">Hoạt động Truyền thông LinkedIn &amp; Campus</span>
+                <span class="olympia-sub-note">4 bài đăng tiêu biểu • Bấm từng ảnh để xem chi tiết</span>
+              </div>
+
+              <div class="mon-gallery-grid">
+                <article class="mon-post-card double-box">
+                  <button
+                    type="button"
+                    class="mon-thumb-btn"
+                    data-modal-title="Student Ambassador — Mondelez Taste The Future 2027"
+                    data-modal-desc="Bài đăng chia sẻ hành trình Đại sứ sinh viên Mondelez Taste The Future Management Trainee 2027 trên LinkedIn (162 impressions)."
+                    data-modal-img="mon 1.png"
+                  >
+                    <img
+                      src="mon 1.png"
+                      alt="Bài đăng LinkedIn hành trình Student Ambassador Mondelez Taste The Future 2027"
+                      class="mon-thumb-img"
+                    />
+                  </button>
+                  <div class="mon-post-meta">
+                    <span class="oval-sticker sticker-pink">Campus Ambassador</span>
+                    <span class="time-pill">162 impressions</span>
+                  </div>
+                  <h5 class="mon-post-title">MY JOURNEY AS A STUDENT AMBASSADOR</h5>
+                  <p class="mon-post-desc">
+                    Bài viết giới thiệu vai trò Đại sứ sinh viên tại HUST &amp; UET, kết nối sinh viên với chương trình Quản trị viên Tập sự Mondelez Kinh Đô 2027.
+                  </p>
+                </article>
+
+                <article class="mon-post-card double-box">
+                  <button
+                    type="button"
+                    class="mon-thumb-btn"
+                    data-modal-title="Chính thức mở đơn ứng tuyển Management Trainee 2027"
+                    data-modal-desc="Bài truyền thông mở đơn ứng tuyển Mondelēz Taste The Future Management Trainee 2027 (254 impressions)."
+                    data-modal-img="mon 2.png"
+                  >
+                    <img
+                      src="mon 2.png"
+                      alt="Bài đăng mở đơn ứng tuyển Mondelez Management Trainee 2027"
+                      class="mon-thumb-img"
+                    />
+                  </button>
+                  <div class="mon-post-meta">
+                    <span class="oval-sticker sticker-butter">Mở đơn ứng tuyển</span>
+                    <span class="time-pill">254 impressions</span>
+                  </div>
+                  <h5 class="mon-post-title">CHÍNH THỨC MỞ ĐƠN MANAGEMENT TRAINEE 2027</h5>
+                  <p class="mon-post-desc">
+                    Truyền tải thông tin các phòng ban tuyển dụng (Marketing, Sales, HR, Supply Chain) và quy trình ứng tuyển tới cộng đồng sinh viên.
+                  </p>
+                </article>
+
+                <article class="mon-post-card double-box">
+                  <button
+                    type="button"
+                    class="mon-thumb-btn is-wide"
+                    data-modal-title="Program Webinar — Discovering The Edge of MDLZ Future Leaders"
+                    data-modal-desc="Bài truyền thông chuỗi webinar giao lưu cùng các Management Trainee và lãnh đạo tại Mondelez Kinh Đô."
+                    data-modal-img="mon 3.png"
+                  >
+                    <img
+                      src="mon 3.png"
+                      alt="Bài truyền thông Webinar Discovering The Edge of MDLZ Future Leaders"
+                      class="mon-thumb-img"
+                    />
+                  </button>
+                  <div class="mon-post-meta">
+                    <span class="oval-sticker sticker-blue">Program Webinar</span>
+                    <span class="time-pill">27.11.2026</span>
+                  </div>
+                  <h5 class="mon-post-title">[WEBINAR] DISCOVERING THE EDGE OF MDLZ FUTURE LEADERS</h5>
+                  <p class="mon-post-desc">
+                    Quảng bá buổi chia sẻ trực tuyến giúp sinh viên hiểu rõ hơn về môi trường làm việc và định hướng phát triển lãnh đạo trẻ.
+                  </p>
+                </article>
+
+                <article class="mon-post-card double-box">
+                  <button
+                    type="button"
+                    class="mon-thumb-btn is-wide"
+                    data-modal-title="Hội thảo chuyên đề tại HUST — Lean Six Sigma &amp; Cơ hội nghề nghiệp"
+                    data-modal-desc="Bài truyền thông Hội thảo chuyên đề tại ĐH Bách khoa Hà Nội đạt 2.391 lượt hiển thị trên LinkedIn."
+                    data-modal-img="mon 4.png"
+                  >
+                    <img
+                      src="mon 4.png"
+                      alt="Bài truyền thông Hội thảo tại HUST - 2391 impressions"
+                      class="mon-thumb-img"
+                    />
+                  </button>
+                  <div class="mon-post-meta">
+                    <span class="oval-sticker sticker-lime">Hội thảo tại HUST</span>
+                    <span class="time-pill">2,391 impressions</span>
+                  </div>
+                  <h5 class="mon-post-title">[HỘI THẢO HUST] LEAN SIX SIGMA &amp; CƠ HỘI NGHỀ NGHIỆP</h5>
+                  <p class="mon-post-desc">
+                    Bài truyền thông hội thảo chuyên đề tổ chức trực tiếp tại hội trường C9 410 ĐH Bách khoa Hà Nội, đạt 2.391 impressions.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </article>
+
+          <!-- Activity 3: Hội Sinh viên HUST -->
+          <article class="extra-card extra-card-showcase extra-card-cream reveal" data-category="comms event club">
+            <div class="extra-top-grid">
+              <div class="extra-visual-col">
+                <div class="collage-frame frame-pink">
+                  <div class="collage-photo-wrap">
+                    <img
+                      src="pro5 hsv.jpg"
+                      alt="Nguyễn Thảo Nguyên — Ban Truyền thông và Sự kiện Hội Sinh viên HUST"
+                      class="collage-main-img"
+                    />
+                  </div>
+                  <div class="oval-sticker sticker-blue collage-tag-1">Leader team Instagram</div>
+                  <div class="oval-sticker sticker-butter collage-tag-2">09/2023 – 12/2025</div>
+                </div>
+              </div>
+
+              <div class="extra-content-col">
+                <div class="extra-meta-row">
+                  <span class="time-pill">09/2023 – 12/2025</span>
+                  <span class="role-badge">Mảng Viết, Sự kiện &amp; Leader team Instagram</span>
+                </div>
+                <h3 class="extra-heading">
+                  <span class="retro-slab-sm slab-blue">HỘI SINH VIÊN HUST</span>
+                </h3>
+                <p class="extra-org">Ban Truyền thông và Sự kiện Hội Sinh viên — Đại học Bách khoa Hà Nội</p>
+                <div class="double-box extra-desc-box">
+                  <ul class="retro-bullet-list">
+                    <li>Lập kế hoạch, lên timeline, brainstorm ý tưởng và viết bài trên fanpage Hội Sinh viên Đại học Bách khoa Hà Nội.</li>
+                    <li>Phối hợp trong vai trò Ban Tổ chức để lên ý tưởng, điều phối và thực hiện các chương trình lớn của Đại học.</li>
+                    <li>Trực tiếp vận hành kênh Instagram của Ban: xây dựng kế hoạch bài đăng hàng tháng, theo dõi tương tác và phân công nhân sự trong team.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sự kiện 1: Chào tân Sinh viên Bách khoa 2023 -->
+            <div class="ycaw-showcase-wrap">
+              <div class="ynet-event-banner event-banner-pink double-box">
+                <span class="event-number-pill">SỰ KIỆN 01</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">LEADER TEAM MERCHANDISE CHÀO TÂN 2023</h4>
+                  <p class="event-spotlight-sub">Chào tân Sinh viên Bách khoa 2023 • Điều phối nhân sự, sản xuất – vận hành Merchandise &amp; Chiến dịch Truyền thông Viral TikTok/Facebook</p>
+                </div>
+              </div>
+
+              <!-- KPI Highlight Strip -->
+              <div class="merch-kpi-grid">
+                <div class="merch-kpi-card double-box kpi-butter">
+                  <span class="kpi-num">700+</span>
+                  <span class="kpi-label">Áo Chào tân được bán ra</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-pink">
+                  <span class="kpi-num">200</span>
+                  <span class="kpi-label">Móc khóa Chào tân</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-blue">
+                  <span class="kpi-num">232K+</span>
+                  <span class="kpi-label">Lượt xem chuỗi video TikTok quảng bá</span>
+                </div>
+              </div>
+
+              <!-- Vai trò & Kỹ năng nổi bật -->
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">VAI TRÒ ĐIỀU HÀNH &amp; TRUYỀN THÔNG</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    <strong>Quản lý &amp; Điều phối nhân sự:</strong> Trực tiếp dẫn dắt, phân công nhiệm vụ hợp lý và theo sát tiến độ làm việc của các thành viên trong Team Áo Chào tân.
+                  </li>
+                  <li>
+                    <strong>Làm việc với đối tác &amp; Vận hành sản xuất:</strong> Chủ động liên hệ, đàm phán và phối hợp chặt chẽ cùng xưởng may và các bên liên quan để kiểm soát chất lượng, tiến độ áo thành phẩm.
+                  </li>
+                  <li>
+                    <strong>Tổ chức quy trình đóng gói &amp; Trả áo:</strong> Xây dựng quy trình kiểm đếm, đóng gói chỉn chu và điều phối trả hơn 700 áo cùng 200 móc khóa tận tay sinh viên nhanh chóng, chính xác.
+                  </li>
+                  <li>
+                    <strong>Truyền thông đa nền tảng:</strong> Lên kế hoạch, định hướng nội dung và triển khai chiến dịch quảng bá áo Chào tân trên Facebook &amp; TikTok, mang lại lượng tương tác và độ phủ sóng cao trong cộng đồng sinh viên.
+                  </li>
+                </ul>
+
+                <div class="skill-pill-grid" style="margin-top: 14px;">
+                  <span class="skill-pill">Tổ chức sự kiện</span>
+                  <span class="skill-pill">Vận hành dự án</span>
+                  <span class="skill-pill">Quản lý nhân sự &amp; Teamwork</span>
+                  <span class="skill-pill">Làm việc với nhà cung cấp</span>
+                  <span class="skill-pill">Theo dõi, tổng hợp &amp; Đánh giá hiệu quả truyền thông</span>
+                  <span class="skill-pill">Lên nội dung &amp; Quay dựng</span>
+                </div>
+              </div>
+
+              <!-- 2 Ảnh thiết kế & vận hành Merchandise (mockup áo 23, áo 23) -->
+              <div class="merch-two-grid">
+                <button type="button" class="ycaw-btc-card frame-blue" data-modal-title="Áo Chào tân 2023 — Mockup Thiết kế HUST FEST" data-modal-desc="Mockup thiết kế áo Chào tân HUST Fest 2023 với bảng tuần hoàn HUSTeR mặt trước và đồ họa khoa học mặt sau." data-modal-img="mockup áo 23.jpg">
+                  <div class="ycaw-btc-img-wrap">
+                    <img src="mockup áo 23.jpg" alt="Mockup thiết kế áo Chào tân 2023" />
+                  </div>
+                  <span class="oval-sticker sticker-butter ycaw-btc-tag">Mockup Áo HUST Fest 2023</span>
+                </button>
+
+                <button type="button" class="ycaw-btc-card frame-butter" data-modal-title="Thành phẩm 700+ Áo Chào tân đóng gói" data-modal-desc="Những lô áo Chào tân Bách khoa 2023 hoàn thiện, kiểm đếm và đóng gói cẩn thận trước khi bàn giao tới sinh viên." data-modal-img="áo 23.jpg">
+                  <div class="ycaw-btc-img-wrap">
+                    <img src="áo 23.jpg" alt="Thành phẩm áo Chào tân 2023 đóng gói" />
+                  </div>
+                  <span class="oval-sticker sticker-lime ycaw-btc-tag">700+ Áo thành phẩm &amp; Đóng gói</span>
+                </button>
+              </div>
+
+              <!-- 2 Bài viết Facebook (Mở form áo & Đặt bàn sảnh D3) -->
+              <div class="merch-two-grid">
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap thumb-contain">
+                    <img
+                      src="thumbnail áo.jpg"
+                      alt="Chính thức mở form đăng ký Áo Chào tân 2023"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Truyền thông &amp; Mở đơn</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">[HOT] CHÍNH THỨC MỞ FORM ĐĂNG KÝ ÁO CHÀO TÂN 2023</h5>
+                    <p class="work-media-desc">
+                      Bài đăng mở đơn đặt áo Chào tân HUST Fest 2023 trên fanpage Hội Sinh viên ĐH Bách khoa Hà Nội kèm ưu đãi Giftbox khi mua combo và lịch trình sự kiện 18/11/2023.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid0qSSNeRJqD16SRUxrg385dbA1KkEy2GGRAiPVWLPquKGHijctANgXZz9S8q2aVQ6ml"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📣 Quản lý truyền thông Áo Chào tân</span>
+                    <span>Hội Sinh viên HUST</span>
+                  </div>
+                </article>
+
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="thumbnail đặt bàn ctan23.jpg"
+                      alt="Đặt bàn truyền thông tại sảnh D3 - Chào tân 2023"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-pink">Chụp ảnh &amp; Điều phối sự kiện</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">ĐẶT BÀN TRUYỀN THÔNG SẢNH D3 — CHÀO TÂN SINH VIÊN 2023</h5>
+                    <p class="work-media-desc">
+                      Hoạt động đặt bàn trực tiếp tại sảnh D3 để giải đáp thắc mắc, phát ấn phẩm và giới thiệu lịch trình chuỗi sự kiện Chào tân sinh viên Bách khoa 2023.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid01DEtJivQiXgv1sDDjxNKuNnwjrd7QfBzVozX8ngDMV3U7Z948dhY5iXEAzV6NVTcl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📸 Chụp ảnh &amp; Điều phối sự kiện</span>
+                    <span>Hội Sinh viên HUST</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Chuỗi 4 Video TikTok Viral quảng cáo Áo Chào tân -->
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-pink">Chuỗi Video TikTok Viral Quảng bá Áo Chào tân</span>
+                <span class="olympia-sub-note">4 Reels nổi bật • Kỹ năng: Lên nội dung &amp; Quay dựng</span>
+              </div>
+
+              <div class="tiktok-phones-grid">
+                <!-- TikTok 1 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail vid áo 1.png"
+                        alt="TikTok Flex Áo Chào tân 2023"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 90.4K views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 90.4K</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">FLEX ÁO CHÀO TÂN 2023 — SHADOW BOX</h5>
+                    <p class="work-media-desc">
+                      Video bắt trend Vinahouse khoe trực tiếp thiết kế mặt trước – sau áo Chào tân trước biểu tượng I ❤️ BK.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7299090774707211525?lang=vi-VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (90.4K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- TikTok 2 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail vid áo 2.png"
+                        alt="TikTok Hậu trường may áo Chào tân 2023"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 8,787 views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 8,787</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">HẬU TRƯỜNG “CÔNG NHÂN CED” MAY ÁO</h5>
+                    <p class="work-media-desc">
+                      Video hài hước cập nhật tiến độ sản xuất áo HUST Fest 2023 giúp giữ nhiệt tương tác trong lúc sinh viên chờ nhận áo.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7301550213544561925?lang=vi-VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (8.8K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- TikTok 3 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail vid áo 3.png"
+                        alt="TikTok Tỏ tình thành công ở Bách Khoa"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 57.3K views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 57.3K</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">BÍ QUYẾT TỎ TÌNH Ở BÁCH KHOA</h5>
+                    <p class="work-media-desc">
+                      Video tình huống hài hước gắn với tân sinh viên K68 giúp tăng độ nhận diện cho chuỗi sự kiện Chào tân 2023.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7302054800928050440?lang=vi-VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (57.3K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- TikTok 4 -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail vid áo 4.png"
+                        alt="TikTok Cảnh báo bất ổn Chào tân 2023"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 75.6K views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 75.6K</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">CẢNH BÁO “BẤT ỔN” CHÀO TÂN 2023</h5>
+                    <p class="work-media-desc">
+                      Video giải trí mở đầu bằng hook gây tò mò thu hút lượng xem và bình luận cao từ cộng đồng sinh viên Bách khoa.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7299469259657317637?lang=vi-VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (75.6K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Sự kiện 2: Tiếng hát Sinh viên Bách khoa 2024 - Euphony -->
+            <div class="ycaw-showcase-wrap">
+              <div class="ynet-event-banner event-banner-butter double-box">
+                <span class="event-number-pill">SỰ KIỆN 02</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">TIẾNG HÁT SINH VIÊN BÁCH KHOA 2024 — EUPHONY</h4>
+                  <p class="event-spotlight-sub">Ban Tổ chức • Điều phối sự kiện, nhân sự, thí sinh &amp; Truyền thông chương trình</p>
+                </div>
+              </div>
+
+              <!-- KPI Highlight Strip -->
+              <div class="merch-two-grid">
+                <div class="merch-kpi-card double-box kpi-pink">
+                  <span class="kpi-num">100+</span>
+                  <span class="kpi-label">Thí sinh tài năng tham dự cuộc thi</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-blue">
+                  <span class="kpi-num">2.000+</span>
+                  <span class="kpi-label">Sinh viên tham gia Đêm Chung kết</span>
+                </div>
+              </div>
+
+              <!-- Vai trò & Kỹ năng nổi bật -->
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">VAI TRÒ BAN TỔ CHỨC &amp; TRUYỀN THÔNG</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    <strong>Điều phối sự kiện &amp; Hậu cần chương trình:</strong> Trực tiếp tham gia điều phối vận hành xuyên suốt từ vòng Sơ khảo, Chung khảo đến Đêm Chung kết quy mô hơn 2.000 khán giả.
+                  </li>
+                  <li>
+                    <strong>Điều phối nhân sự &amp; Hỗ trợ thí sinh:</strong> Kết nối, phân công nhịp nhàng cùng các thành viên Ban Tổ chức và đồng hành, hướng dẫn hơn 100 thí sinh qua từng vòng thi đảm bảo lịch trình thông suốt.
+                  </li>
+                  <li>
+                    <strong>Phụ trách truyền thông chương trình:</strong> Lên ý tưởng nội dung, viết bài truyền thông đa chặng (đặt bàn tuyển thí sinh, recap các vòng thi) nhằm thu hút thí sinh và lan tỏa sức nóng của Euphony 2024.
+                  </li>
+                </ul>
+
+                <div class="skill-pill-grid" style="margin-top: 14px;">
+                  <span class="skill-pill">Tổ chức sự kiện</span>
+                  <span class="skill-pill">Điều phối chương trình</span>
+                  <span class="skill-pill">Teamwork &amp; Quản lý nhân sự</span>
+                  <span class="skill-pill">Lên nội dung &amp; Viết bài</span>
+                </div>
+              </div>
+
+              <!-- 3 Bài viết Facebook Euphony 2024 -->
+              <div class="work-cards-grid">
+                <!-- Euphony Post 1 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="thumbnail btc eu24.jpg"
+                      alt="Recap Vòng Sơ khảo Tiếng hát Sinh viên Bách khoa 2024 - Euphony"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Nội dung • Điều phối • Tổ chức</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">RECAP VÒNG SƠ KHẢO TIẾNG HÁT SINH VIÊN BÁCH KHOA 2024 – EUPHONY</h5>
+                    <p class="work-media-desc">
+                      Bài viết tổng kết vòng Sơ khảo cuộc thi Euphony 2024 cùng đội ngũ Ban Tổ chức, Ban Giám khảo và hơn 100 thí sinh tài năng tranh tài.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid0pDtVMVkRUx9WJQkSBSzBKsKeVj1SpKH78yP1sorLhyKqcmkzwFfiErUkcLfbHKcEl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>🎤 Lên nội dung, Viết bài, Điều phối, Tổ chức</span>
+                    <span>Euphony 2024</span>
+                  </div>
+                </article>
+
+                <!-- Euphony Post 2 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="thumbnail đặt bàn eu24.jpg"
+                      alt="Đặt bàn truyền thông tuyển thí sinh Euphony 2024 tại sảnh D3"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Nội dung • Điều phối • Tổ chức</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">ĐẶT BÀN TRUYỀN THÔNG &amp; TUYỂN THÍ SINH EUPHONY 2024 TẠI SẢNH D3</h5>
+                    <p class="work-media-desc">
+                      Bài viết kêu gọi đăng ký những giờ chót và ghi lại hoạt động đặt bàn tư vấn, hỗ trợ thí sinh trực tiếp tại sảnh D3 ĐH Bách khoa Hà Nội.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid0apRRAhnrRJBawa82CeZTdJ27Xs1GVfZwWR1DzKsX2ec7bWKG788PZpbu5PM9p5xBl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>🎤 Lên nội dung, Viết bài, Điều phối, Tổ chức</span>
+                    <span>Euphony 2024</span>
+                  </div>
+                </article>
+
+                <!-- Euphony Post 3 -->
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="thumbnail ckhao eu24.png"
+                      alt="Recap Chung kết Tiếng hát Sinh viên Bách khoa 2024 - Euphony"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Nội dung • Điều phối • Tổ chức</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">RECAP ĐÊM CHUNG KẾT TIẾNG HÁT SINH VIÊN BÁCH KHOA 2024 – EUPHONY</h5>
+                    <p class="work-media-desc">
+                      Bài viết và bộ ảnh lưu giữ những khoảnh khắc bùng nổ trên sân khấu Đêm Chung kết quy mô hơn 2.000 khán giả khép lại mùa giải Euphony 2024.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid0vQeHsG45B6EikXdwmfXxFtZh3LSTuXeqAGAW7YQ7YMSeAA8qTBvopNixX54eYxhvl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>🎤 Lên nội dung, Viết bài, Điều phối, Tổ chức</span>
+                    <span>Euphony 2024</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Sự kiện 3: Leader Team Merchandise Chào tân 2024 -->
+              <div class="ynet-event-banner event-banner-blue double-box" style="margin-top: 8px;">
+                <span class="event-number-pill">SỰ KIỆN 03</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">LEADER TEAM MERCHANDISE CHÀO TÂN 2024</h4>
+                  <p class="event-spotlight-sub">Chào tân Sinh viên Bách khoa 2024 – Aurora • Điều phối nhân sự, sản xuất bộ Merchandise &amp; Chiến dịch Truyền thông Facebook/TikTok</p>
+                </div>
+              </div>
+
+              <!-- KPI Highlight Strip -->
+              <div class="merch-kpi-grid">
+                <div class="merch-kpi-card double-box kpi-butter">
+                  <span class="kpi-num">500+</span>
+                  <span class="kpi-label">Áo Chào tân được bán ra</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-pink">
+                  <span class="kpi-num">200+</span>
+                  <span class="kpi-label">Dây thẻ (Lanyard) Chào tân</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-blue">
+                  <span class="kpi-num">100+</span>
+                  <span class="kpi-label">Túi Tote &amp; Mũ Chào tân</span>
+                </div>
+              </div>
+
+              <!-- Vai trò & Kỹ năng nổi bật -->
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">VAI TRÒ ĐIỀU HÀNH &amp; TRUYỀN THÔNG</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    <strong>Dẫn dắt &amp; Phân công Team Merchandise:</strong> Xây dựng kế hoạch vận hành, điều phối công việc cho từng thành viên theo suốt hành trình từ lúc mở form đặt hàng đến ngày bàn giao sản phẩm.
+                  </li>
+                  <li>
+                    <strong>Làm việc cùng xưởng may &amp; Nhà cung cấp:</strong> Chủ động trao đổi, giám sát quy cách và chất lượng sản xuất cho đa dạng ấn phẩm (Áo Black/White Tee, Túi Tote, Dây thẻ Lanyard, Mũ) nhằm đảm bảo thành phẩm chỉn chu, đúng tiến độ.
+                  </li>
+                  <li>
+                    <strong>Vận hành đóng gói Combo &amp; Trả hàng chuẩn xác:</strong> Chuẩn hóa quy trình kiểm kho, phân loại đơn và tổ chức trả hơn 500 áo, 200 dây thẻ cùng 100+ túi &amp; mũ trực tiếp tới các bạn sinh viên Bách khoa.
+                  </li>
+                  <li>
+                    <strong>Triển khai chiến dịch truyền thông HUST Fest 2024:</strong> Sáng tạo nội dung chụp ảnh concept và quay dựng chuỗi video TikTok quảng bá bộ sưu tập Merchandise, giúp phiên bản Limited (100 áo) nhanh chóng hết đơn và tạo độ phủ rộng rãi.
+                  </li>
+                </ul>
+
+                <div class="skill-pill-grid" style="margin-top: 14px;">
+                  <span class="skill-pill">Tổ chức sự kiện</span>
+                  <span class="skill-pill">Vận hành dự án</span>
+                  <span class="skill-pill">Quản lý nhân sự &amp; Teamwork</span>
+                  <span class="skill-pill">Làm việc với nhà cung cấp</span>
+                  <span class="skill-pill">Lên nội dung &amp; Chụp ảnh</span>
+                  <span class="skill-pill">Quay dựng TikTok</span>
+                </div>
+              </div>
+
+              <!-- Split Layout: Full Merch bên trái + Grid 2x2 bài viết Facebook bên phải -->
+              <div class="merch-split-layout">
+                <button type="button" class="ycaw-btc-card frame-butter merch-full-card" data-modal-title="Bộ sưu tập Merchandise Chào tân 2024 — HUST FEST" data-modal-desc="Poster tổng hợp trọn bộ Merchandise HUST Fest Ver.2024 gồm White Tee (Limited), Black Tee, Tote Bag và Lanyard." data-modal-img="full merch.jpg">
+                  <div class="ycaw-btc-img-wrap">
+                    <img src="full merch.jpg" alt="Full bộ sưu tập Merchandise Chào tân 2024 - HUST FEST" />
+                  </div>
+                  <span class="oval-sticker sticker-butter ycaw-btc-tag">Full Merch HUST Fest 2024</span>
+                </button>
+
+                <div class="merch-four-grid">
+                  <!-- Post 1 -->
+                  <article class="work-media-card double-box">
+                    <div class="work-media-thumb-wrap thumb-contain">
+                      <img
+                        src="thumbnail áo đen.jpg"
+                        alt="Mở form đăng ký Combo Merchandise Chào tân 2024"
+                        class="work-media-thumb"
+                      />
+                      <span class="work-skill-badge badge-lime">Nội dung • Viết bài</span>
+                    </div>
+                    <div class="work-media-body">
+                      <h5 class="work-media-title">[CỰC NÓNG] MỞ FORM MERCHANDISE CHÀO TÂN 2024</h5>
+                      <p class="work-media-desc">
+                        Bài đăng mở đơn bộ sưu tập HUST Fest 2024 gồm Black Tee, Tote Bag &amp; Lanyard kèm lịch trình chuỗi sự kiện 23/11/2024.
+                      </p>
+                      <div class="work-media-actions">
+                        <a
+                          href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid02pbcxVqgWdmmFetMHPtAUzFaLihMAxn3HXQdVNeZW16YksusRPh9jgYJ86urN4Rcvl"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="fb-link-btn"
+                        >
+                          <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                          </svg>
+                          <span>Xem bài viết trên Facebook</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="work-media-footer">
+                      <span>✍️ Lên nội dung, Viết bài</span>
+                      <span>Chào tân 2024</span>
+                    </div>
+                  </article>
+
+                  <!-- Post 2 -->
+                  <article class="work-media-card double-box">
+                    <div class="work-media-thumb-wrap thumb-contain">
+                      <img
+                        src="thumbnail áo trắng.jpg"
+                        alt="Mở form Áo Chào tân 2024 phiên bản Limited White Tee"
+                        class="work-media-thumb"
+                      />
+                      <span class="work-skill-badge badge-pink">Nội dung • Viết bài</span>
+                    </div>
+                    <div class="work-media-body">
+                      <h5 class="work-media-title">[HOT] MỞ FORM ÁO CHÀO TÂN 2024 — PHIÊN BẢN LIMITED</h5>
+                      <p class="work-media-desc">
+                        Bài viết ra mắt và mở đăng ký mẫu White Tee giới hạn 100 chiếc duy nhất cho mùa Chào tân Bách khoa 2024.
+                      </p>
+                      <div class="work-media-actions">
+                        <a
+                          href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid02ijecPhYznBxDRyKhsh7xMCpM7MHGfvaMKnJyEExER8Kn3imyjCQKVjpno3ZWkhtLl"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="fb-link-btn"
+                        >
+                          <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                          </svg>
+                          <span>Xem bài viết trên Facebook</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="work-media-footer">
+                      <span>✍️ Lên nội dung, Viết bài</span>
+                      <span>Chào tân 2024</span>
+                    </div>
+                  </article>
+
+                  <!-- Post 3 -->
+                  <article class="work-media-card double-box">
+                    <div class="work-media-thumb-wrap">
+                      <img
+                        src="thumbnail pr áo 1.jpg"
+                        alt="Bộ ảnh PR Áo Chào tân 2024 - Hà Nội có thu, tôi có em"
+                        class="work-media-thumb"
+                      />
+                      <span class="work-skill-badge badge-lime">Nội dung • Viết bài • Chụp ảnh</span>
+                    </div>
+                    <div class="work-media-body">
+                      <h5 class="work-media-title">[HÀ NỘI CÓ THU, TÔI CÓ… EM] — CONCEPT ÁO CHÀO TÂN</h5>
+                      <p class="work-media-desc">
+                        Bài viết storytelling kết hợp bộ ảnh chụp cặp đôi áo Trắng &amp; Đen tại giảng đường Bách khoa, kêu gọi đặt đơn Merchandise và tham gia Đại nhạc hội 23/11.
+                      </p>
+                      <div class="work-media-actions">
+                        <a
+                          href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid02ZSb6JZpYBv5X39ScRtfadZxDVCDAiQRXVzHUQvAujUzVN92aaMVh4FPg7zna81Jxl"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="fb-link-btn"
+                        >
+                          <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                          </svg>
+                          <span>Xem bài viết trên Facebook</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="work-media-footer">
+                      <span>📸 Lên nội dung, Viết bài, Chụp ảnh</span>
+                      <span>Chào tân 2024</span>
+                    </div>
+                  </article>
+
+                  <!-- Post 4 -->
+                  <article class="work-media-card double-box">
+                    <div class="work-media-thumb-wrap">
+                      <img
+                        src="thumbnail pr áo 2.jpg"
+                        alt="Merchandise Đậm Chất Riêng - Chào tân Aurora 2024"
+                        class="work-media-thumb"
+                      />
+                      <span class="work-skill-badge badge-pink">Nội dung • Viết bài • Chụp ảnh</span>
+                    </div>
+                    <div class="work-media-body">
+                      <h5 class="work-media-title">[⚛️ MERCHANDISE – ĐẬM CHẤT RIÊNG] AURORA 2024</h5>
+                      <p class="work-media-desc">
+                        Bài đếm ngược 10 ngày tới HUST Fest 2024 cùng ảnh chụp thực tế áo White/Black Tee, Tote Bag và Combo Chào tân ưu đãi dành cho sinh viên.
+                      </p>
+                      <div class="work-media-actions">
+                        <a
+                          href="https://www.facebook.com/hoisinhvienbkhn/posts/pfbid02BxHMjinVdhcAF5cHQ5jRW3ga6TunjiiupWpZqDoBzwr5VB6y4xDR9hc9yMswv9m9l"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="fb-link-btn"
+                        >
+                          <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                          </svg>
+                          <span>Xem bài viết trên Facebook</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="work-media-footer">
+                      <span>📸 Lên nội dung, Viết bài, Chụp ảnh</span>
+                      <span>Chào tân 2024</span>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <!-- Chuỗi 3 Video TikTok Quảng bá Chào tân 2024 -->
+              <div class="olympia-subhead">
+                <span class="oval-sticker sticker-blue">Chuỗi Video TikTok Viral Quảng bá Chào tân 2024</span>
+                <span class="olympia-sub-note">3 Reels nổi bật • 101.8K+ views • Kỹ năng: Lên nội dung &amp; Quay dựng</span>
+              </div>
+
+              <div class="tiktok-phones-grid tiktok-three-grid">
+                <!-- TikTok 1 (2024) -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail áo 1.png"
+                        alt="TikTok Siêu phẩm áo chào tân HUST FEST 2024"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 21.7K views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 21.7K</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">SIÊU PHẨM ÁO CHÀO TÂN HUST FEST 2024 🔥</h5>
+                    <p class="work-media-desc">
+                      Video bắt trend khoe thiết kế mặt sau áo Black Tee HUST Fest 2024 cùng thông báo mở form đăng ký trên fanpage Hội Sinh viên ĐHBKHN.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7435658768332999957"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (21.7K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- TikTok 2 (2024) -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail áo 2.png"
+                        alt="TikTok Có gì hot tại Bách khoa - Chào tân 2024"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 73.6K views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 73.6K</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">CÓ GÌ HOT TẠI BÁCH KHOA? 🔥</h5>
+                    <p class="work-media-desc">
+                      Video ngắn dẫn dắt không khí náo nhiệt của chuỗi sự kiện Chào tân sinh viên Bách khoa 2024 đạt hơn 73.6K lượt xem tự nhiên.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7434905466087509265"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (73.6K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- TikTok 3 (2024) -->
+                <article class="reel-phone-card double-box">
+                  <div class="phone-mockup">
+                    <div class="phone-notch">
+                      <span>TikTok</span>
+                      <span>@cedhust</span>
+                      <span>•••</span>
+                    </div>
+                    <div class="phone-screen phone-screen-media">
+                      <img
+                        src="thumbnail áo 3.png"
+                        alt="TikTok Quét QR đăng ký Merchandise Chào tân 2024"
+                        class="phone-thumb-img"
+                      />
+                      <span class="reel-play-pill tiktok-view-pill">▶ 6,544 views</span>
+                    </div>
+                    <div class="phone-footer">
+                      <span>👁️ 6,544</span>
+                      <span>🎵 TikTok</span>
+                    </div>
+                    <div class="oval-sticker sticker-butter mockup-tag-bottom">Lên nội dung &amp; Quay dựng</div>
+                  </div>
+                  <div class="reel-phone-info">
+                    <h5 class="work-media-title">NHẮC HẸN ĐÓNG ĐƠN MERCHANDISE 17/11</h5>
+                    <p class="work-media-desc">
+                      Video gắn mã QR trực tiếp kêu gọi tân sinh viên hoàn tất đăng ký áo Black Tee HUST Fest 2024 trước hạn đóng form 17/11.
+                    </p>
+                    <div class="reel-links-wrap">
+                      <a
+                        href="https://www.tiktok.com/@cedhust/video/7436408243565399303"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn tiktok-link-btn"
+                      >
+                        <span>▶ Xem TikTok (6.5K)</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </article>
+
+          <!-- Activity 4: CLB Môi Trường & Cộng đồng EAS -->
+          <article class="extra-card extra-card-showcase extra-card-lime reveal" data-category="club event comms">
+            <div class="extra-top-grid">
+              <div class="extra-visual-col">
+                <div class="collage-frame frame-lime">
+                  <div class="collage-photo-wrap">
+                    <img
+                      src="c3.jpg"
+                      alt="Nguyễn Thảo Nguyên — Chủ nhiệm CLB Môi Trường và Cộng đồng EAS"
+                      class="collage-main-img img-focus-c3"
+                    />
+                  </div>
+                  <div class="oval-sticker sticker-lime collage-tag-1">Chủ nhiệm CLB</div>
+                  <div class="oval-sticker sticker-butter collage-tag-2">2020 – 2023</div>
+                </div>
+              </div>
+
+              <div class="extra-content-col">
+                <div class="extra-meta-row">
+                  <span class="time-pill">2020 – 2023</span>
+                  <span class="role-badge">Chủ nhiệm CLB</span>
+                </div>
+                <h3 class="extra-heading">
+                  <span class="retro-slab-sm slab-lime">CLB MÔI TRƯỜNG &amp; CỘNG ĐỒNG EAS</span>
+                </h3>
+                <p class="extra-org">Trường THPT Chuyên Lê Quý Đôn — Điện Biên</p>
+                <div class="double-box extra-desc-box">
+                  <ul class="retro-bullet-list">
+                    <li>Chịu trách nhiệm định hướng, điều hành các dự án cộng đồng và quản lý nhân sự của CLB (40 thành viên, 5 ban chuyên môn).</li>
+                    <li>Trực tiếp lên kế hoạch, kết nối nhà trường – nhà tài trợ và tổ chức các chiến dịch gây quỹ vì môi trường và cộng đồng địa phương.</li>
+                    <li>Quản lý fanpage CLB, lên timeline nội dung hàng tháng và chỉ đạo truyền thông cho từng chiến dịch.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sự kiện 1 (Nổi bật - đưa lên đầu): Đổi giấy lấy cây -->
+            <div class="ycaw-showcase-wrap">
+              <div class="ynet-event-banner event-banner-lime double-box">
+                <span class="event-number-pill">SỰ KIỆN NỔI BẬT</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">CHIẾN DỊCH ĐỔI GIẤY LẤY CÂY</h4>
+                  <p class="event-spotlight-sub">Chủ nhiệm CLB &amp; Điều phối dự án • Thu gom tái chế, trao cây xanh &amp; Gây quỹ thiện nguyện</p>
+                </div>
+              </div>
+
+              <!-- KPI Highlight Strip -->
+              <div class="merch-kpi-grid">
+                <div class="merch-kpi-card double-box kpi-butter">
+                  <span class="kpi-num">4 tấn</span>
+                  <span class="kpi-label">Giấy vụn thu được</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-pink">
+                  <span class="kpi-num">500+</span>
+                  <span class="kpi-label">Cây xanh trao tận tay học sinh</span>
+                </div>
+                <div class="merch-kpi-card double-box kpi-blue">
+                  <span class="kpi-num">50+</span>
+                  <span class="kpi-label">Bộ sách tái sử dụng tặng học sinh vùng cao</span>
+                </div>
+              </div>
+
+              <!-- Vai trò Chủ nhiệm & Điều phối -->
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">VAI TRÒ CHỦ NHIỆM CLB &amp; ĐIỀU PHỐI DỰ ÁN</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    <strong>Điều phối tổng thể &amp; Phân công nhân sự:</strong> Lập kế hoạch triển khai chiến dịch, phân công đầu việc và theo sát các ban trong suốt thời gian thu gom, quy đổi cây và tổng kết.
+                  </li>
+                  <li>
+                    <strong>Kết nối nhà trường &amp; Đối tác thu gom:</strong> Làm việc với Ban Giám hiệu, đơn vị thu gom phế liệu và vườn ươm để chuẩn bị cây xanh cũng như đảm bảo đầu ra gây quỹ minh bạch.
+                  </li>
+                  <li>
+                    <strong>Vận hành điểm đổi cây &amp; Lan tỏa cộng đồng:</strong> Trực tiếp phụ trách điểm tiếp nhận tại trường, phân loại sách vở còn mới để tặng học sinh vùng cao và ủng hộ quỹ thiện nguyện miền Trung.
+                  </li>
+                </ul>
+
+                <div class="skill-pill-grid" style="margin-top: 14px;">
+                  <span class="skill-pill">Quản lý &amp; Điều phối CLB</span>
+                  <span class="skill-pill">Tổ chức sự kiện cộng đồng</span>
+                  <span class="skill-pill">Kết nối đối tác &amp; Nhà trường</span>
+                  <span class="skill-pill">Truyền thông &amp; Gây quỹ</span>
+                </div>
+              </div>
+
+              <!-- 2 Ảnh & Link Facebook Đổi giấy lấy cây -->
+              <div class="merch-two-grid">
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="đglc 1.jpg"
+                      alt="Phân loại và thu gom hơn 4 tấn giấy trong chiến dịch Đổi giấy lấy cây"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Điều phối &amp; Vận hành</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">THU GOM &amp; PHÂN LOẠI HƠN 4 TẤN GIẤY VỤN</h5>
+                    <p class="work-media-desc">
+                      Các thành viên EAS trực tiếp tiếp nhận, cân đo và phân loại hàng tấn giấy vụn cùng sách giáo khoa cũ từ học sinh và người dân mang tới quy đổi.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/EASLeQuyDonDBP/posts/pfbid05cnrdjMwGDGtp6KvKUQDgwqVE-6aMBLYLbQv6i5N5y7bC5SajqSjHPzt8UJUqbZ8a?locale=vi_VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>♻️ 4 tấn giấy • 50+ bộ sách</span>
+                    <span>CLB EAS</span>
+                  </div>
+                </article>
+
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="đglc 2.jpg"
+                      alt="Trao hơn 500 cây xanh đến tay các bạn học sinh trong chương trình Đổi giấy lấy cây"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-pink">Truyền thông &amp; Tổ chức</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">TRAO TẶNG 500+ CÂY XANH TỚI HỌC SINH</h5>
+                    <p class="work-media-desc">
+                      Hơn 500 chậu sen đá, xương rồng và cây xanh được chuẩn bị kỹ lưỡng để trao tận tay các bạn học sinh nhằm lan tỏa thói quen sống xanh và tái chế.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/EASLeQuyDonDBP/posts/pfbid05cnrdjMwGDGtp6KvKUQDgwqVE-6aMBLYLbQv6i5N5y7bC5SajqSjHPzt8UJUqbZ8a?locale=vi_VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>🌱 500+ cây xanh trao tặng</span>
+                    <span>CLB EAS</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Bài báo nổi bật từ Phụ nữ Việt Nam -->
+              <article class="eas-press-feature double-box">
+                <div class="eas-press-thumb-wrap">
+                  <img
+                    src="đglc 3.jpg"
+                    alt="Báo Phụ nữ Việt Nam đưa tin về chương trình Đổi giấy lấy cây của CLB EAS"
+                    class="eas-press-thumb"
+                  />
+                  <span class="work-skill-badge badge-lime">Báo chí đưa tin</span>
+                </div>
+                <div class="eas-press-body">
+                  <div class="eas-press-kicker">
+                    <span class="oval-sticker sticker-butter">Báo Phụ nữ Việt Nam</span>
+                    <span class="time-pill">21/11/2022</span>
+                  </div>
+                  <h5 class="eas-press-title">Nhóm trẻ lan tỏa sức sống xanh trong cộng đồng</h5>
+                  <p class="eas-press-desc">
+                    Bài viết ghi nhận hành trình của CLB Môi trường và Cộng đồng EAS (THPT Chuyên Lê Quý Đôn, Điện Biên) thu gom hơn <strong>4 tấn giấy</strong>, trao hơn <strong>500 cây xanh</strong> và gây quỹ thiện nguyện hướng về đồng bào miền Trung.
+                  </p>
+                  <div class="work-media-actions">
+                    <a
+                      href="https://phunuvietnam.vn/dien-bien-nhom-hoc-sinh-thpt-thu-hon-4-tan-giay-tu-chuong-trinh-doi-giay-lay-cay-20221108095751058.htm?gidzl=FW5t3l7RnK4x7N4F_CF7Jp4PS0NXoPP8BnCgKEUVdXXy5IzGjSYQI2eMUmAsovf2V48g2pF-w8Lvyzd3GW"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="fb-link-btn delegate-article-btn"
+                    >
+                      <span>📰 Đọc bài báo trên Phụ nữ Việt Nam</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Sự kiện 2: 2 Dự án cộng đồng (Dạy Tiếng Anh & Tri ân 20/10) -->
+              <div class="ynet-event-banner event-banner-pink double-box" style="margin-top: 8px;">
+                <span class="event-number-pill">DỰ ÁN CỘNG ĐỒNG</span>
+                <div class="event-banner-titles">
+                  <h4 class="event-spotlight-title">DẠY TIẾNG ANH MIỄN PHÍ &amp; TẶNG QUÀ TRI ÂN 20/10</h4>
+                  <p class="event-spotlight-sub">Leader Team • Điều phối dự án, kết nối nhà tài trợ – trường học, sản xuất &amp; Truyền thông</p>
+                </div>
+              </div>
+
+              <!-- Vai trò Leader Team (ngắn gọn, rõ ràng) -->
+              <div class="double-box exp-detail-card">
+                <h4 class="card-kicker">VAI TRÒ LEADER TEAM</h4>
+                <ul class="retro-bullet-list">
+                  <li>
+                    <strong>Điều phối dự án &amp; Phân chia công việc:</strong> Lập kế hoạch triển khai và phân công đầu việc phù hợp cho từng thành viên theo tiến độ dự án.
+                  </li>
+                  <li>
+                    <strong>Kết nối trường học &amp; Nhà tài trợ:</strong> Trực tiếp liên hệ Trường THCS Thanh An cùng các đơn vị đồng hành để phối hợp tổ chức lớp học và chuẩn bị quà tặng.
+                  </li>
+                  <li>
+                    <strong>Sản xuất &amp; Truyền thông:</strong> Phụ trách chuẩn bị tài liệu giảng dạy, gói quà tri ân, đồng thời lên nội dung truyền thông lan tỏa hoạt động trên fanpage CLB.
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 2 Dự án cộng đồng -->
+              <div class="merch-two-grid">
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="dạy ta.jpg"
+                      alt="Lớp học Tiếng Anh miễn phí cho học sinh dân tộc thiểu số tại THCS Thanh An"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-lime">Leader Team • Dự án Giáo dục</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">LỚP HỌC TIẾNG ANH MIỄN PHÍ TẠI THCS XÃ THANH AN</h5>
+                    <p class="work-media-desc">
+                      Chuỗi buổi học và giao lưu Tiếng Anh miễn phí kết hợp trò chơi tương tác dành cho các em học sinh dân tộc thiểu số tại Trường THCS xã Thanh An.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/EASLeQuyDonDBP/posts/pfbid02cFkNDMPqAvqyZAbjhq1DMRfGxgZbfSb7M7iHU3CR1uFrkei25AYiYLGkhqT4Yc43l?locale=vi_VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>📚 Điều phối • Kết nối trường • Truyền thông</span>
+                    <span>THCS Thanh An</span>
+                  </div>
+                </article>
+
+                <article class="work-media-card double-box">
+                  <div class="work-media-thumb-wrap">
+                    <img
+                      src="ảnh 2011.jpg"
+                      alt="Hoạt động tặng quà tri ân lao động nữ nhân ngày 20/10 của CLB EAS"
+                      class="work-media-thumb"
+                    />
+                    <span class="work-skill-badge badge-pink">Leader Team • Tri ân 20/10</span>
+                  </div>
+                  <div class="work-media-body">
+                    <h5 class="work-media-title">[20/10 WITH EAS] TẶNG QUÀ TRI ÂN LAO ĐỘNG NỮ</h5>
+                    <p class="work-media-desc">
+                      Dự án chuẩn bị hoa và phần quà nhỏ trao tận tay các cô, các chị lao động nữ, lao công nhân dịp Phụ nữ Việt Nam 20/10 để gửi lời cảm ơn chân thành.
+                    </p>
+                    <div class="work-media-actions">
+                      <a
+                        href="https://www.facebook.com/EASLeQuyDonDBP/posts/pfbid02JuiUsw1xTickdDchfGrAffNZCV5oeGumSua7XJzGgAEUd8LWEpBLeT8SLg4Mgt5l?locale=vi_VN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="fb-link-btn"
+                      >
+                        <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                        <span>Xem bài viết trên Facebook</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="work-media-footer">
+                    <span>🌷 Điều phối • Nhà tài trợ • Sản xuất</span>
+                    <span>20/10 with EAS</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. OTHER ACTIVITIES ==================== -->
+    <section id="other-activities" class="section-other">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <svg class="sparkle sparkle-md" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 4C37 18 46 27 60 32C46 37 37 46 32 60C27 46 18 37 4 32C18 27 27 18 32 4Z" />
+          </svg>
+          <h2 class="other-title">
+            <span class="retro-slab slab-butter">HOẠT ĐỘNG KHÁC</span>
+            <span class="retro-script script-pink other-sub-overlay">Delegate &amp; Spotlight</span>
+          </h2>
+          <svg class="sparkle sparkle-md" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 4C37 18 46 27 60 32C46 37 37 46 32 60C27 46 18 37 4 32C18 27 27 18 32 4Z" />
+          </svg>
+        </div>
+
+        <div class="delegate-grid">
+          <!-- Delegate 1: World Youth Festival 2026 -->
+          <article class="delegate-card delegate-card-pink double-box reveal">
+            <div class="delegate-media-duo duo-portrait">
+              <button
+                type="button"
+                class="delegate-media-btn"
+                data-modal-title="Liên hoan Thanh niên Thế giới 2026 - World Youth Festival 2026"
+                data-modal-desc="Nguyễn Thảo Nguyên cùng Quốc kỳ Việt Nam tại Ekaterinburg, Liên bang Nga (11–17/09/2026)."
+                data-modal-img="ảnh wyf.JPG"
+              >
+                <img
+                  src="ảnh wyf.JPG"
+                  alt="Nguyễn Thảo Nguyên cầm cờ Việt Nam tại World Youth Festival 2026 ở Ekaterinburg, Nga"
+                  class="delegate-media-img is-photo"
+                />
+                <span class="delegate-media-cap">Ekaterinburg, Nga</span>
+              </button>
+
+              <button
+                type="button"
+                class="delegate-media-btn"
+                data-modal-title="Chứng nhận Đại biểu — World Youth Festival 2026"
+                data-modal-desc="Participant Certificate ghi nhận 1 trong 10.000 lãnh đạo trẻ từ 191 quốc gia tham dự International Festival of Youth 2026."
+                data-modal-img="cert wyf.png"
+              >
+                <img
+                  src="cert wyf.png"
+                  alt="Participant Certificate World Youth Festival 2026 - Nguyen Thao Nguyen"
+                  class="delegate-media-img is-cert"
+                />
+                <span class="delegate-media-cap">Certificate</span>
+              </button>
+            </div>
+
+            <div class="delegate-info-col">
+              <div class="delegate-badge-top">
+                <span class="oval-sticker sticker-pink">Tài trợ toàn phần</span>
+                <span class="delegate-year">2026</span>
+              </div>
+              <h3 class="delegate-title">Liên hoan Thanh niên Thế giới 2026 - World Youth Festival 2026</h3>
+              <p class="delegate-desc">
+                Là <mark class="delegate-highlight">1 trong 100 đại biểu Việt Nam được tài trợ toàn phần</mark>, đại diện thanh niên giao lưu cùng <mark class="delegate-highlight">10.000 lãnh đạo trẻ từ 191 quốc gia</mark> tại Ekaterinburg, Liên bang Nga (11–17/09/2026). Trực tiếp góp phần <mark class="delegate-highlight">lan tỏa hình ảnh văn hóa Việt Nam</mark> và xây dựng mạng lưới đối thoại quốc tế.
+              </p>
+              <div class="delegate-link-row">
+                <a
+                  href="https://vovworld.vn/vi-VN/xa-hoi-doi-song/lan-toa-hinh-anh-viet-nam-tai-lien-hoan-thanh-nien-quoc-te-2026-2466444.vov5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="fb-link-btn delegate-article-btn"
+                >
+                  <span>📰 Đọc bài báo trên VOV World</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Delegate 2: VCOY 2025 -->
+          <article class="delegate-card delegate-card-blue double-box reveal">
+            <div class="delegate-media-duo">
+              <button
+                type="button"
+                class="delegate-media-btn"
+                data-modal-title="Hội nghị Thanh niên Việt Nam về Khí hậu VCOY 2025"
+                data-modal-desc="Tham dự Hội nghị Thanh niên Việt Nam về Khí hậu VCOY 2025 tại Hà Nội ngày 08/11/2025."
+                data-modal-img="ảnh vcoy.jpg"
+              >
+                <img
+                  src="ảnh vcoy.jpg"
+                  alt="Nguyễn Thảo Nguyên tại Hội nghị Thanh niên Việt Nam về Khí hậu VCOY 2025"
+                  class="delegate-media-img is-photo"
+                />
+                <span class="delegate-media-cap">Hà Nội • 08/11/2025</span>
+              </button>
+
+              <button
+                type="button"
+                class="delegate-media-btn"
+                data-modal-title="Giấy chứng nhận Đại biểu VCOY 2025"
+                data-modal-desc="Certificate of Appreciation ghi nhận sự tham gia tích cực trong toàn bộ hoạt động tại VCOY 2025."
+                data-modal-img="cert vcoy.png"
+              >
+                <img
+                  src="cert vcoy.png"
+                  alt="Giấy chứng nhận Đại biểu VCOY 2025 - Nguyễn Thảo Nguyên"
+                  class="delegate-media-img is-cert"
+                />
+                <span class="delegate-media-cap">Certificate</span>
+              </button>
+            </div>
+
+            <div class="delegate-info-col">
+              <div class="delegate-badge-top">
+                <span class="oval-sticker sticker-blue">Đại biểu chính thức</span>
+                <span class="delegate-year">2025</span>
+              </div>
+              <h3 class="delegate-title">Hội nghị Thanh niên Việt Nam về Khí hậu VCOY 2025</h3>
+              <p class="delegate-desc">
+                Tham dự với vai trò <mark class="delegate-highlight">Đại biểu chính thức</mark> trong hội nghị quy tụ <mark class="delegate-highlight">hơn 300 thanh niên cả nước</mark> tại Hà Nội (08/11/2025) do <mark class="delegate-highlight">YNET Việt Nam</mark> tổ chức cùng đối tác UNICEF. Thảo luận, chia sẻ sáng kiến và đóng góp tiếng nói thanh niên hướng tới <mark class="delegate-highlight">hội nghị khí hậu COP30</mark>.
+              </p>
+              <div class="delegate-link-row">
+                <a
+                  href="https://www.facebook.com/ynetvietnam/posts/pfbid02NGRhMjU8KHWo6bFCkGkTdDeNB6JyXUiATr4szNpLstEH3jx5J9c9AvixvkkxJrWil?locale=vi_VN"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="fb-link-btn"
+                >
+                  <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                  </svg>
+                  <span>Xem bài viết YNET Việt Nam</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Delegate 3: I ACT EDUCATOR -->
+          <article class="delegate-card delegate-card-lime double-box reveal">
+            <div class="delegate-media-duo">
+              <button
+                type="button"
+                class="delegate-media-btn"
+                data-modal-title="I ACT Peer Educator Workshop Vietnam 2025"
+                data-modal-desc="Tập huấn nâng cao năng lực thanh niên về khí hậu &amp; năng lượng bền vững tại Casa Italia, Hà Nội (29/11/2025)."
+                data-modal-img="ảnh i act.jpg"
+              >
+                <img
+                  src="ảnh i act.jpg"
+                  alt="Các đại biểu tại I ACT Peer Educator Workshop tại Casa Italia Hà Nội"
+                  class="delegate-media-img is-photo"
+                />
+                <span class="delegate-media-cap">Casa Italia, Hà Nội</span>
+              </button>
+
+              <button
+                type="button"
+                class="delegate-media-btn"
+                data-modal-title="Chứng nhận Tham gia — I ACT Peer Educator Workshop 2025"
+                data-modal-desc="Certificate of Participation cấp bởi Đại sứ quán Ý tại Hà Nội (29/11/2025)."
+                data-modal-img="cert i act.jpg"
+              >
+                <img
+                  src="cert i act.jpg"
+                  alt="Certificate of Participation I ACT Peer Educator Workshop 2025 - Nguyễn Thảo Nguyên"
+                  class="delegate-media-img is-cert"
+                />
+                <span class="delegate-media-cap">Certificate</span>
+              </button>
+            </div>
+
+            <div class="delegate-info-col">
+              <div class="delegate-badge-top">
+                <span class="oval-sticker sticker-lime">Đại biểu</span>
+                <span class="delegate-year">2025</span>
+              </div>
+              <h3 class="delegate-title">Chương trình I ACT EDUCATOR</h3>
+              <p class="delegate-desc">
+                Là <mark class="delegate-highlight">1 trong 40 thanh niên</mark> tham dự workshop do <mark class="delegate-highlight">Đại sứ quán Ý tại Hà Nội</mark> phối hợp cùng <mark class="delegate-highlight">IRENA, YNET &amp; UNDP Việt Nam</mark> tổ chức tại Casa Italia (29/11/2025). Cập nhật kiến thức về <mark class="delegate-highlight">chuyển dịch năng lượng bền vững</mark> và thực hành xây dựng sáng kiến khí hậu cộng đồng.
+              </p>
+              <div class="delegate-link-row">
+                <a
+                  href="https://www.facebook.com/ItalyinVietnam/posts/pfbid02eHobbCd6u6KooQWTHDn1oVgp4pT7TdRkCXSry9sDS1gtcno27os3fbvyZDRGsbo9l?locale=vi_VN"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="fb-link-btn"
+                >
+                  <svg class="fb-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12z"/>
+                  </svg>
+                  <span>Xem bài viết ĐSQ Ý tại Việt Nam</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLOSING CTA (Slide 10 style) ==================== -->
+    <footer id="contact-cta" class="closing-section">
+      <div class="checker-strip" aria-hidden="true"></div>
+
+      <div class="container closing-inner">
+        <div class="closing-photo-col reveal">
+          <div class="speech-bubble closing-bubble">Let's work together!</div>
+          <div class="closing-avatar-wrap">
+            <img src="ảnh pro5.jpg" alt="Nguyễn Thảo Nguyên" class="closing-avatar" />
+          </div>
+        </div>
+
+        <div class="closing-text-col reveal">
+          <h2 class="closing-heading">
+            <span class="retro-slab slab-pink closing-big">LET'S COOK UP</span>
+            <span class="retro-slab slab-pink closing-big">SOMETHING</span>
+            <span class="retro-script script-blue closing-script">Creative and Meaningful!</span>
+          </h2>
+          <p class="closing-sub">
+            Hãy cùng tạo nên những chiến dịch truyền thông sáng tạo và ý nghĩa!
+          </p>
+
+          <div class="closing-contact-actions">
+            <a href="mailto:thaonguyenwork7@gmail.com" class="pill-btn pill-btn-white">
+              <span>✉ thaonguyenwork7@gmail.com</span>
+            </a>
+            <a href="tel:0857897558" class="pill-btn pill-btn-butter">
+              <span>📞 0857897558</span>
+            </a>
+            <button
+              type="button"
+              class="pill-btn pill-btn-pink"
+              data-copy="thaonguyenwork7@gmail.com"
+            >
+              <span>Sao chép Email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="closing-footnote">
+        © 2026 Nguyễn Thảo Nguyên • Communications Intern Portfolio
+      </div>
+      <div class="checker-strip" aria-hidden="true"></div>
+    </footer>
+  </main>
+
+  <!-- Modal for Mockup / Poster Preview -->
+  <div class="modal-backdrop" id="mockupModal" hidden aria-hidden="true">
+    <div class="modal-dialog double-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Đóng hộp thoại">✕</button>
+      <div class="modal-badge" id="modalBadge">Khung Mockup Sẵn Sàng</div>
+      <div class="modal-img-wrap" id="modalImgWrap" hidden>
+        <img id="modalImg" src="" alt="Xem trước ấn phẩm" class="modal-preview-img" />
+      </div>
+      <h3 id="modalTitle" class="modal-title">Chi tiết Mockup</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="modal-tip" id="modalTip">
+        💡 Mẹo: Bạn chỉ cần thay thẻ <code>.placeholder-screen</code> trong <code>index.html</code> bằng thẻ <code>&lt;img src="..."&gt;</code> hoặc gắn đường dẫn <code>href</code> thật của bài viết/video.
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="pill-btn pill-btn-pink" id="modalOkBtn">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
